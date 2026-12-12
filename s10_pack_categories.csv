@@ -4,18 +4,18 @@ category,tier,cell,player,ver,pos,board,fills,flags,price,window
 2-way D,1,1,Larry Bird,Celtics,SF,9.73,2-way wing Glue Trade value,faded:Scorer/Shooter/Driver,22.0,8 to 32
 2-way D,1,1,Draymond Green,2016-17 Warriors,PF,7.98,Elite peri D Elite int D 2-way wing Glue Stretch 4 Screener Trade value,S9 as alltime Warriors,139.0,125 to 149
 2-way D,1,1,Josh Smith,,PF,7.34,Elite int D 2-way wing Glue Stretch 4 Rolling big Trade value,,133.0,119 to 143
+2-way D,1,1,Toumani Camara,,PF,6.05,Elite peri D Elite int D 2-way wing Glue Stretch 4 Trade value,,236.0,222 to 246
+2-way D,1,1,Ausar Thompson,,SF,5.56,Elite peri D Elite int D 2-way wing Glue Trade value,,212.0,198 to 222
+2-way D,1,1,James Worthy,Lakers,SF,5.35,Elite int D 2-way wing Glue Screener Trade value,faded:Fouls,89.0,75 to 99
+2-way D,1,1,OG Anunoby,,SF,5.12,Elite peri D Elite int D 2-way wing Glue Trade value,,111.0,97 to 121
+2-way D,1,1,Bobby Jones,,SF,5.08,Elite peri D Elite int D 2-way wing Glue Trade value,,200.0,186 to 210
 2-way D,1,1,Scottie Barnes,,PF,4.96,Elite int D 2-way wing Glue Trade value,faded:Passer,147.0,129 to 174
-2-way D,1,1,James Worthy,Lakers,SF,4.41,Elite int D 2-way wing Screener Trade value,faded:Fouls/Glue,89.0,75 to 99
-2-way D,1,1,Ausar Thompson,,SF,4.06,Elite peri D Elite int D 2-way wing Trade value,,212.0,198 to 222
-2-way D,1,1,Bobby Jones,,SF,3.58,Elite peri D Elite int D 2-way wing Trade value,,200.0,186 to 210
-2-way D,1,1,Toumani Camara,,PF,3.3,Elite peri D Elite int D 2-way wing Stretch 4 Trade value,,236.0,222 to 246
+2-way D,1,1,Gerald Wallace,,SF,4.92,Elite peri D 2-way wing Glue Trade value,,130.0,116 to 140
+2-way D,1,1,Jaden McDaniels,,SF,4.89,Elite peri D Elite int D 2-way wing Glue Trade value,,151.0,137 to 161
+2-way D,1,1,Dan Roundfield,,PF,3.53,Elite int D 2-way wing Glue Screener Trade value,no S7-9 mins,299.0,OVR est
 2-way D,1,1,Bam Adebayo,,C,2.61,Elite int D 2-way wing Rolling big Trade value,,148.0,134 to 158
-2-way D,1,1,OG Anunoby,,SF,2.12,Elite peri D Elite int D 2-way wing Trade value,,111.0,97 to 121
-2-way D,1,1,Dan Roundfield,,PF,2.03,Elite int D 2-way wing Screener Trade value,no S7-9 mins,299.0,OVR est
-2-way D,1,1,Gerald Wallace,,SF,1.92,Elite peri D 2-way wing Trade value,,130.0,116 to 140
-2-way D,1,1,Jaden McDaniels,,SF,1.89,Elite peri D Elite int D 2-way wing Trade value,,151.0,137 to 161
+2-way D,1,1,Herbert Jones,,SF,1.28,Elite peri D 2-way wing Glue,no S7-9 mins,350.0,319 to 380
 2-way D,1,1,Anthony Mason,Hornets,C,0.76,Elite int D 2-way wing Screener Trade value,no S7-9 mins,298.0,OVR est
-2-way D,1,1,Herbert Jones,,SF,-0.22,Elite peri D 2-way wing,no S7-9 mins,350.0,319 to 380
 2-way D,2,2,LeBron James,Heat,SF,31.92,Takeover Pure shooter Driver / fouls Elite peri D 2-way wing Glue Screener Trade value,faded:Fouls,3.0,1 to 13
 2-way D,2,2,Kevin Durant,2016-17 Warriors,SF,24.72,Takeover Pure shooter Driver / fouls 2-way wing Glue Trade value,D<85 S9 as alltime Thunder,9.0,1 to 19
 2-way D,2,2,Michael Jordan,Bulls,SG,22.45,Driver / fouls Elite peri D 2-way wing Trade value,faded:Takeover/Combo G/Glue,5.0,1 to 15
@@ -28,30 +28,30 @@ category,tier,cell,player,ver,pos,board,fills,flags,price,window
 2-way D,2,2,Jaylen Brown,,SF,8.47,Elite peri D 2-way wing Trade value,faded:Shooter/Fouls,78.0,64 to 88
 2-way D,2,2,Evan Mobley,Cavaliers,PF,7.6,Elite int D 2-way wing Stretch 4 Rolling big Trade value,,118.0,104 to 128
 2-way D,2,2,Jaren Jackson Jr.,,C,6.96,Elite int D 2-way wing Glue Stretch 4 Screener Trade value,S9 as alltime Grizzlies,145.0,131 to 155
+2-way D,2,2,Larry Nance,Cavaliers,SF,5.39,Elite peri D 2-way wing Glue,S9 as alltime Suns,247.0,233 to 257
+2-way D,2,2,Amen Thompson,,SG,4.58,Elite peri D 2-way wing Glue Trade value,,178.0,164 to 188
 2-way D,2,2,Dave DeBusschere,1971-72 Knicks,PF,4.35,Elite int D 2-way wing Stretch 4 Rolling big Trade value,S9 as alltime Knicks,143.0,129 to 153
-2-way D,2,2,Larry Nance,Cavaliers,SF,3.89,Elite peri D 2-way wing,S9 as alltime Suns,247.0,233 to 257
 2-way D,2,2,Nicolas Claxton,,C,3.27,2-way wing Rolling big,D<85,257.0,243 to 267
-2-way D,2,2,Amen Thompson,,SG,3.08,Elite peri D 2-way wing Trade value,,178.0,164 to 188
 2-way D,2,2,Rick Barry,,SF,2.95,Driver / fouls 2-way wing Glue Trade value,D<85 faded:Passer,66.0,52 to 76
 2-way D,2,2,Cooper Flagg,,SF,2.47,2-way wing,D<85,156.0,142 to 166
+2-way D,2,2,Tari Eason,,PF,2.42,2-way wing Glue,no S7-9 mins,320.0,289 to 350
 2-way D,2,2,Jonathan Isaac,,PF,2.38,2-way wing Rolling big,D<85,371.0,340 to 401
+2-way D,2,2,Aaron Gordon,,PF,2.31,2-way wing Glue Stretch 4,D<85,191.0,177 to 201
 2-way D,2,2,Chris Bosh,Raptors,PF,2.03,2-way wing Rolling big,faded:Glue,128.0,114 to 138
+2-way D,2,2,Shawn Marion,Suns,SF,1.81,2-way wing Glue,D<85 S9 as classic 2002-03 Suns,117.0,103 to 127
+2-way D,2,2,Ron Holland,,PF,1.71,2-way wing Glue,D<85 no S7-9 mins,355.0,324 to 385
 2-way D,2,2,Stephon Castle,,SG,1.56,Elite peri D 2-way wing Trade value,,213.0,195 to 240
-2-way D,2,2,Aaron Gordon,,PF,1.25,2-way wing Stretch 4,D<85,191.0,177 to 201
+2-way D,2,2,Dean Wade,,PF,1.53,2-way wing Glue,D<85 no S7-9 mins,507.0,476 to 537
+2-way D,2,2,Jack Marin,,SF,1.41,2-way wing Glue,,253.0,239 to 263
 2-way D,2,2,Pascal Siakam,Pacers,PF,1.18,2-way wing Stretch 4,faded:Passer,113.0,99 to 123
 2-way D,2,2,David West,,PF,1.17,2-way wing Screener Trade value,no S7-9 mins,356.0,325 to 386
 2-way D,2,2,Jimmy Butler,Heat,SF,1.13,Elite peri D 2-way wing,,65.0,51 to 75
 2-way D,2,2,Robert Williams III,,C,1.12,2-way wing Rolling big,,455.0,424 to 485
-2-way D,2,2,Tari Eason,,PF,0.92,2-way wing,no S7-9 mins,320.0,289 to 350
-2-way D,2,2,Shawn Marion,Suns,SF,0.31,2-way wing,D<85 S9 as classic 2002-03 Suns,117.0,103 to 127
+2-way D,2,2,Jamaal Wilkes,,SF,0.76,2-way wing Glue Trade value,no S7-9 mins,307.0,276 to 337
 2-way D,2,2,Glenn Robinson,Bucks,SF,0.29,2-way wing,D<85 faded:Shooter/Glue/Passer,94.0,80 to 104
-2-way D,2,2,Ron Holland,,PF,0.21,2-way wing,D<85 no S7-9 mins,355.0,324 to 385
-2-way D,2,2,Dean Wade,,PF,0.03,2-way wing,D<85 no S7-9 mins,507.0,476 to 537
 2-way D,2,2,Isaiah Stewart,,C,0.01,Elite int D 2-way wing Screener,no S7-9 mins,448.0,417 to 478
-2-way D,2,2,Jack Marin,,SF,-0.09,2-way wing,,253.0,239 to 263
 2-way D,2,2,Jarred Vanderbilt,,PF,-0.35,2-way wing,D<85 no S7-9 mins,715.0,OVR est
 2-way D,2,2,Larry Kenon,,SF,-0.67,2-way wing,D<85,261.0,230 to 291
-2-way D,2,2,Jamaal Wilkes,,SF,-0.74,2-way wing Trade value,no S7-9 mins,307.0,276 to 337
 Combo G,1,1 S7f,Kobe Bryant,Lakers,SG,28.79,Takeover Elite peri D Trade value,faded:Shooter/Driver/Fouls,4.0,1 to 14
 Combo G,1,1 S9,Gilbert Arenas,,PG,21.26,Takeover Pure shooter Driver / fouls Scoring PG Combo guard,D<85,26.0,12 to 36
 Combo G,1,1 S9,Shai Gilgeous-Alexander,,PG,19.46,Driver / fouls Scoring PG Combo guard Trade value,faded:Takeover/Shooter/Glue,6.0,1 to 16
@@ -68,6 +68,7 @@ Combo G,1,1 S9,Cade Cunningham,,PG,8.78,Scoring PG Combo guard Trade value,D<85,
 Combo G,1,1 S9,Luka Doncic,Mavericks,PG,8.18,Combo guard,D<85 S9 as current faded:Driver/Fouls/Scoring PG,34.0,20 to 44
 Combo G,1,1 S9,Baron Davis,Pelicans,PG,7.51,Scoring PG Combo guard,faded:Driver/Fouls,61.0,47 to 71
 Combo G,1,1 S9,Damian Lillard,Trail Blazers,PG,6.48,Pure shooter Scoring PG Combo guard Trade value,D<85 faded:Driver,85.0,67 to 112
+Combo G,1,1 S8,Derrick White,,PG,6.29,Elite peri D Glue Scoring PG Combo guard Trade value,faded:Fouls,267.0,236 to 297
 Combo G,1,1 S9,Jo Jo White,,PG,6.03,Elite peri D Combo guard Trade value,faded:Driver/Fouls/Scoring PG,165.0,151 to 175
 Combo G,1,1 S8,Kyrie Irving,Cavaliers,PG,5.74,Driver / fouls Combo guard Trade value,D<85 faded:Shooter/Scoring PG,48.0,34 to 58
 Combo G,1,1 S9,Joe Dumars,Pistons,SG,5.56,Elite peri D Scoring PG Combo guard Trade value,faded:Shooter/Driver/Fouls,59.0,45 to 69
@@ -77,7 +78,6 @@ Combo G,1,1 S9,Jamal Murray,,PG,5.17,Pure shooter Scoring PG Combo guard,D<85,15
 Combo G,1,1 S8,Penny Hardaway,Magic,PG,5.04,Combo guard Trade value,faded:Driver/Scoring PG/Glue,52.0,38 to 62
 Combo G,1,1 S9,Tim Hardaway,Warriors,PG,4.74,Elite peri D Scoring PG Combo guard Trade value,<6'2,157.0,139 to 184
 Combo G,1,1 S9,Fred Brown,,PG,4.69,Pure shooter Scoring PG Combo guard,D<85 faded:Scorer/Driver,119.0,101 to 146
-Combo G,1,1 S8,Derrick White,,PG,4.61,Elite peri D Glue Scoring PG Combo guard Trade value,faded:Fouls,267.0,236 to 297
 Combo G,1,1 S9,Kyle Lowry,Raptors,PG,4.61,Pure shooter Scoring PG Combo guard Trade value,<6'2,234.0,216 to 261
 Combo G,1,1 S9,Gail Goodrich,,SG,4.45,Pure shooter Combo guard Trade value,<6'2,149.0,135 to 159
 Combo G,1,1 S9,Jalen Brunson,,PG,4.33,Scoring PG Combo guard Trade value,D<85 faded:Driver,107.0,93 to 117
@@ -85,10 +85,10 @@ Combo G,1,1 S9,Manu Ginobili,Spurs,SG,4.08,Combo guard,D<85 faded:Fouls,108.0,94
 Combo G,1,1 S7,Tony Parker,Spurs,PG,3.53,Driver / fouls Combo guard Trade value,D<85 faded:Scoring PG,97.0,83 to 107
 Combo G,1,1 S9,John Starks,,SG,3.51,Elite peri D Combo guard Trade value,,171.0,153 to 198
 Combo G,1,1 S8,John Stockton,Jazz,PG,3.38,Elite peri D Combo guard Trade value,<6'2 faded:Scoring PG/Passer,71.0,57 to 81
+Combo G,1,1 S7,Derek Harper,Mavericks,PG,3.33,Elite peri D Glue Combo guard,faded:Passer,182.0,168 to 192
 Combo G,1,1 S8,Don Ohl,,PG,2.76,Driver / fouls Scoring PG Combo guard,D<85,252.0,221 to 282
 Combo G,1,1 S9,Dave Bing,,PG,2.63,Driver / fouls Scoring PG Combo guard,D<85,181.0,163 to 208
 Combo G,1,1 S8,Steve Francis,,PG,2.41,Driver / fouls Scoring PG Combo guard,D<85,166.0,152 to 176
-Combo G,1,1 S7,Derek Harper,Mavericks,PG,2.35,Elite peri D Combo guard,faded:Glue/Passer,182.0,168 to 192
 Combo G,1,1 S8,Richie Guerin,,SG,2.17,Elite peri D Combo guard,faded:Driver/Fouls/Scoring PG,125.0,111 to 135
 Combo G,1,1 S9,Tyrese Haliburton,Pacers,PG,2.14,Driver / fouls Scoring PG Combo guard,D<85 S9 as current,76.0,62 to 86
 Combo G,1,1 S9,Bob Cousy,,PG,2.08,Elite peri D Scoring PG Combo guard Trade value,<6'2 faded:Fouls,79.0,65 to 89
@@ -103,20 +103,20 @@ Combo G,2,2 S8f,Tracy McGrady,Magic,SG,22.61,Takeover Pure shooter Glue Trade va
 Combo G,2,2 S7f,Michael Jordan,Bulls,SG,22.45,Driver / fouls Elite peri D 2-way wing Trade value,faded:Takeover/Combo G/Glue,5.0,1 to 15
 Combo G,2,2 S8f,Stephen Curry,Warriors,PG,21.21,Takeover Pure shooter Driver / fouls Trade value,D<85 faded:Combo G/Passer,20.0,6 to 30
 Combo G,2,2 S9,Magic Johnson,Lakers,PG,19.12,Driver / fouls 2-way wing Glue Combo guard Trade value,,11.0,1 to 21
-Combo G,2,2 S9,Walt Frazier,Knicks,PG,7.61,Driver / fouls Elite peri D Combo guard Trade value,faded:Glue,36.0,22 to 46
+Combo G,2,2 S9,Walt Frazier,Knicks,PG,8.72,Driver / fouls Elite peri D Glue Combo guard Trade value,,36.0,22 to 46
 Combo G,2,2 S9,Donovan Mitchell,,SG,7.25,Combo guard,D<85 faded:Shooter/Driver/Fouls,67.0,53 to 77
 Combo G,2,2 S7f,Devin Booker,Suns,SG,7.0,Pure shooter,D<85 S9 as current faded:Driver/Combo G,44.0,30 to 54
-Combo G,2,2 S9,Ron Harper,,PG,4.7,Elite peri D Combo guard Trade value,faded:Glue/Passer,202.0,188 to 212
+Combo G,2,2 S9,Don Buse,,PG,6.01,Elite peri D Glue Combo guard Trade value,faded:Driver/Fouls/Passer,214.0,200 to 224
+Combo G,2,2 S9,Ron Harper,,PG,5.64,Elite peri D Glue Combo guard Trade value,faded:Passer,202.0,188 to 212
+Combo G,2,2 S7f,Tony Allen,,SG,4.73,Elite peri D Glue Trade value,faded:Combo G,251.0,237 to 261
 Combo G,2,2 S9,Dennis Johnson,Suns,PG,4.63,Elite peri D Combo guard Trade value,faded:Driver/Fouls/Glue,88.0,74 to 98
 Combo G,2,2 S9,Pete Maravich,Jazz,SG,4.32,Driver / fouls Combo guard Trade value,D<85 faded:Shooter,62.0,48 to 72
 Combo G,2,2 S9,Sidney Moncrief,Bucks,SG,4.23,Elite peri D Combo guard Trade value,faded:Driver/Fouls/Passer,103.0,89 to 113
-Combo G,2,2 S9,Don Buse,,PG,3.42,Elite peri D Combo guard Trade value,faded:Driver/Fouls/Glue,214.0,200 to 224
-Combo G,2,2 S7f,Tony Allen,,SG,3.28,Elite peri D Trade value,faded:Combo G,251.0,237 to 261
 Combo G,2,2 S9,Brandon Roy,Trail Blazers,SG,3.26,Glue Combo guard,D<85 faded:Driver,81.0,67 to 91
+Combo G,2,2 S8,Jalen Suggs,,PG,3.09,Elite peri D Glue Combo guard,,290.0,259 to 320
 Combo G,2,2 S9,Charlie Scott,,PG,2.86,Driver / fouls Glue Combo guard,D<85,201.0,183 to 228
 Combo G,2,2 S9,Nate Archibald,,PG,2.73,Driver / fouls Combo guard Trade value,D<85 <6'2,161.0,143 to 188
 Combo G,2,2 S9,Fat Lever,,PG,2.67,Elite peri D Combo guard Trade value,,140.0,126 to 150
-Combo G,2,2 S8,Jalen Suggs,,PG,1.92,Elite peri D Combo guard,,290.0,259 to 320
 Combo G,2,2 S9,Earl Monroe,Wizards,PG,1.28,Driver / fouls Combo guard,D<85,240.0,222 to 267
 Combo G,2,2 S9,Rajon Rondo,Celtics,PG,1.21,Elite peri D Combo guard Trade value,<6'2 faded:Passer,168.0,154 to 178
 Combo G,2,2 S7f,Doug Collins,,SG,1.17,Glue,D<85 faded:Shooter/Combo G,174.0,160 to 184
@@ -139,8 +139,8 @@ Driver,1,1 S8f,Chris Paul,,PG,10.85,Elite peri D Combo guard Trade value,<6'2 fa
 Driver,1,1 S9,Vince Carter,Raptors,SF,10.4,Driver / fouls Trade value,D<85 faded:Takeover/Shooter/Glue,13.0,1 to 23
 Driver,1,1 S9,Derrick Rose,Bulls,PG,9.94,Driver / fouls Scoring PG Combo guard Trade value,D<85 faded:Takeover,30.0,16 to 40
 Driver,1,1 S8f,James Harden,Rockets,SG,9.49,Scoring PG Combo guard Trade value,D<85 faded:Takeover/Driver,39.0,25 to 49
+Driver,1,1 S9,Walt Frazier,Knicks,PG,8.72,Driver / fouls Elite peri D Glue Combo guard Trade value,,36.0,22 to 46
 Driver,1,1 S7f,Luka Doncic,Mavericks,PG,8.18,Combo guard,D<85 S9 as current faded:Driver/Fouls/Scoring PG,34.0,20 to 44
-Driver,1,1 S9,Walt Frazier,Knicks,PG,7.61,Driver / fouls Elite peri D Combo guard Trade value,faded:Glue,36.0,22 to 46
 Driver,1,1 S9,Bob McAdoo,,C,6.7,Driver / fouls Elite int D Screener Trade value,faded:Roller,77.0,63 to 87
 Driver,1,1 S9,Allen Iverson,76ers,PG,5.52,Driver / fouls Elite peri D Combo guard Trade value,<6'2 faded:Scorer/Scoring PG,55.0,41 to 65
 Driver,1,1 S7,Nikola Jokic,Nuggets,C,5.14,Driver / fouls Rolling big Screener Trade value,D<85 S9 as current faded:Fouls,29.0,15 to 39
@@ -169,6 +169,7 @@ Driver,2,2 S8f,Devin Booker,Suns,SG,7.0,Pure shooter,D<85 S9 as current faded:Dr
 Driver,2,2 S7f,Damian Lillard,Trail Blazers,PG,6.48,Pure shooter Scoring PG Combo guard Trade value,D<85 faded:Driver,85.0,67 to 112
 Driver,2,2 S8f,Dirk Nowitzki,Mavericks,PF,6.09,Pure shooter Glue Stretch 4 Screener Trade value,faded:Driver/Fouls,28.0,14 to 38
 Driver,2,2 S8f,Jo Jo White,,PG,6.03,Elite peri D Combo guard Trade value,faded:Driver/Fouls/Scoring PG,165.0,151 to 175
+Driver,2,2 S7f,Don Buse,,PG,6.01,Elite peri D Glue Combo guard Trade value,faded:Driver/Fouls/Passer,214.0,200 to 224
 Driver,2,2 S7f,Clyde Drexler,Trail Blazers,SG,5.95,Glue Trade value,faded:Driver/Fouls/Passer,43.0,29 to 53
 Driver,2,2 S8f,George Gervin,Spurs,SF,5.78,Trade value,faded:Driver/Fouls/Glue,99.0,85 to 109
 Driver,2,2 S9,Kyrie Irving,Cavaliers,PG,5.74,Driver / fouls Combo guard Trade value,D<85 faded:Shooter/Scoring PG,48.0,34 to 58
@@ -181,7 +182,6 @@ Driver,2,2 S7f,Sidney Moncrief,Bucks,SG,4.23,Elite peri D Combo guard Trade valu
 Driver,2,2 S9,Jerry Stackhouse,,SG,4.13,Driver / fouls,D<85 faded:Scorer,93.0,79 to 103
 Driver,2,2 S8f,Dominique Wilkins,Hawks,SF,3.91,Glue Trade value,D<85 faded:Driver,69.0,55 to 79
 Driver,2,2 S8f,Elgin Baylor,Lakers,SF,3.57,Elite peri D Elite int D Trade value,faded:Driver/Glue,45.0,31 to 55
-Driver,2,2 S7f,Don Buse,,PG,3.42,Elite peri D Combo guard Trade value,faded:Driver/Fouls/Glue,214.0,200 to 224
 Driver,2,2 S7f,Brandon Roy,Trail Blazers,SG,3.26,Glue Combo guard,D<85 faded:Driver,81.0,67 to 91
 Driver,2,2 S9,Rick Barry,,SF,2.95,Driver / fouls 2-way wing Glue Trade value,D<85 faded:Passer,66.0,52 to 76
 Driver,2,2 S9,Charlie Scott,,PG,2.86,Driver / fouls Glue Combo guard,D<85,201.0,183 to 228
@@ -218,7 +218,7 @@ Fouls,1,1 S9,Julius Erving,Nets,SF,10.36,Driver / fouls Elite peri D 2-way wing 
 Fouls,1,1 S9,Derrick Rose,Bulls,PG,9.94,Driver / fouls Scoring PG Combo guard Trade value,D<85 faded:Takeover,30.0,16 to 40
 Fouls,1,1 S8,James Harden,Rockets,SG,9.49,Scoring PG Combo guard Trade value,D<85 faded:Takeover/Driver,39.0,25 to 49
 Fouls,1,1 S9,LaMelo Ball,,PG,9.4,Pure shooter Driver / fouls Scoring PG Combo guard,D<85,116.0,98 to 143
-Fouls,1,1 S9,Walt Frazier,Knicks,PG,7.61,Driver / fouls Elite peri D Combo guard Trade value,faded:Glue,36.0,22 to 46
+Fouls,1,1 S9,Walt Frazier,Knicks,PG,8.72,Driver / fouls Elite peri D Glue Combo guard Trade value,,36.0,22 to 46
 Fouls,1,1 S8,Grant Hill,Pistons,SF,7.43,Elite peri D,faded:Scorer/Driver/Glue,41.0,27 to 51
 Fouls,1,1 S9,Bob McAdoo,,C,6.7,Driver / fouls Elite int D Screener Trade value,faded:Roller,77.0,63 to 87
 Fouls,1,1 S9,Damian Lillard,Trail Blazers,PG,6.48,Pure shooter Scoring PG Combo guard Trade value,D<85 faded:Driver,85.0,67 to 112
@@ -256,28 +256,28 @@ Fouls,2,2 S8f,Baron Davis,Pelicans,PG,7.51,Scoring PG Combo guard,faded:Driver/F
 Fouls,2,2 S7f,Joel Embiid,76ers,C,7.39,Elite int D Stretch 4 Screener Trade value,faded:Fouls,56.0,42 to 66
 Fouls,2,2 S7f,Donovan Mitchell,,SG,7.25,Combo guard,D<85 faded:Shooter/Driver/Fouls,67.0,53 to 77
 Fouls,2,2 S9,Devin Booker,Suns,SG,7.0,Pure shooter,D<85 S9 as current faded:Driver/Combo G,44.0,30 to 54
+Fouls,2,2 S7f,Derrick White,,PG,6.29,Elite peri D Glue Scoring PG Combo guard Trade value,faded:Fouls,267.0,236 to 297
 Fouls,2,2 S8f,Dirk Nowitzki,Mavericks,PF,6.09,Pure shooter Glue Stretch 4 Screener Trade value,faded:Driver/Fouls,28.0,14 to 38
+Fouls,2,2 S7f,Don Buse,,PG,6.01,Elite peri D Glue Combo guard Trade value,faded:Driver/Fouls/Passer,214.0,200 to 224
 Fouls,2,2 S7f,Clyde Drexler,Trail Blazers,SG,5.95,Glue Trade value,faded:Driver/Fouls/Passer,43.0,29 to 53
 Fouls,2,2 S8f,George Gervin,Spurs,SF,5.78,Trade value,faded:Driver/Fouls/Glue,99.0,85 to 109
 Fouls,2,2 S8f,Joe Dumars,Pistons,SG,5.56,Elite peri D Scoring PG Combo guard Trade value,faded:Shooter/Driver/Fouls,59.0,45 to 69
+Fouls,2,2 S7f,James Worthy,Lakers,SF,5.35,Elite int D 2-way wing Glue Screener Trade value,faded:Fouls,89.0,75 to 99
 Fouls,2,2 S9,Jamal Murray,,PG,5.17,Pure shooter Scoring PG Combo guard,D<85,159.0,141 to 186
 Fouls,2,2 S9,Tim Hardaway,Warriors,PG,4.74,Elite peri D Scoring PG Combo guard Trade value,<6'2,157.0,139 to 184
 Fouls,2,2 S9,Fred Brown,,PG,4.69,Pure shooter Scoring PG Combo guard,D<85 faded:Scorer/Driver,119.0,101 to 146
-Fouls,2,2 S7f,Derrick White,,PG,4.61,Elite peri D Glue Scoring PG Combo guard Trade value,faded:Fouls,267.0,236 to 297
-Fouls,2,2 S7f,James Worthy,Lakers,SF,4.41,Elite int D 2-way wing Screener Trade value,faded:Fouls/Glue,89.0,75 to 99
 Fouls,2,2 S9,Jalen Brunson,,PG,4.33,Scoring PG Combo guard Trade value,D<85 faded:Driver,107.0,93 to 117
 Fouls,2,2 S7f,Sidney Moncrief,Bucks,SG,4.23,Elite peri D Combo guard Trade value,faded:Driver/Fouls/Passer,103.0,89 to 113
+Fouls,2,2 S8f,Jerry Sloan,,SG,4.09,Elite peri D Glue Trade value,faded:Fouls,144.0,130 to 154
 Fouls,2,2 S8f,Manu Ginobili,Spurs,SG,4.08,Combo guard,D<85 faded:Fouls,108.0,94 to 118
 Fouls,2,2 S9,Dominique Wilkins,Hawks,SF,3.91,Glue Trade value,D<85 faded:Driver,69.0,55 to 79
 Fouls,2,2 S9,Elgin Baylor,Lakers,SF,3.57,Elite peri D Elite int D Trade value,faded:Driver/Glue,45.0,31 to 55
 Fouls,2,2 S7f,Mitch Richmond,Kings,SG,3.55,Pure shooter Trade value,D<85 faded:Takeover/Scorer/Fouls,38.0,24 to 48
-Fouls,2,2 S7f,Don Buse,,PG,3.42,Elite peri D Combo guard Trade value,faded:Driver/Fouls/Glue,214.0,200 to 224
 Fouls,2,2 S9,Brandon Roy,Trail Blazers,SG,3.26,Glue Combo guard,D<85 faded:Driver,81.0,67 to 91
 Fouls,2,2 S9,Charlie Scott,,PG,2.86,Driver / fouls Glue Combo guard,D<85,201.0,183 to 228
 Fouls,2,2 S8,Don Ohl,,PG,2.76,Driver / fouls Scoring PG Combo guard,D<85,252.0,221 to 282
 Fouls,2,2 S9,Chris Webber,Kings,PF,2.7,Rolling big,D<85,95.0,81 to 105
 Fouls,2,2 S9,Fat Lever,,PG,2.67,Elite peri D Combo guard Trade value,,140.0,126 to 150
-Fouls,2,2 S8f,Jerry Sloan,,SG,2.64,Elite peri D Trade value,faded:Fouls,144.0,130 to 154
 Fouls,2,2 S9,Tyrese Haliburton,Pacers,PG,2.14,Driver / fouls Scoring PG Combo guard,D<85 S9 as current,76.0,62 to 86
 Fouls,2,2 S7f,Bob Cousy,,PG,2.08,Elite peri D Scoring PG Combo guard Trade value,<6'2 faded:Fouls,79.0,65 to 89
 Fouls,2,2 S8f,Paul Arizin,,SF,1.05,Elite peri D Trade value,faded:Shooter/Fouls/Passer,64.0,50 to 74
@@ -303,18 +303,35 @@ Glue,1,1 S9,Jayson Tatum,Celtics,SF,15.66,Takeover Pure shooter Driver / fouls E
 Glue,1,1 S9,Scottie Pippen,Bulls,SF,14.16,Elite peri D 2-way wing Glue Trade value,faded:Fouls,31.0,17 to 41
 Glue,1,1 S9,John Havlicek,,SF,12.58,Pure shooter Elite peri D Glue Trade value,,16.0,2 to 26
 Glue,1,1 S7f,Kevin Garnett,Timberwolves,PF,11.44,Driver / fouls Elite int D Screener Trade value,S9 as classic 2003-04 Timberwolves faded:Glue/Passer,32.0,18 to 42
+Glue,1,1,Walt Frazier,Knicks,PG,8.72,Driver / fouls Elite peri D Glue Combo guard Trade value,,36.0,22 to 46
 Glue,1,1 S7,Draymond Green,2016-17 Warriors,PF,7.98,Elite peri D Elite int D 2-way wing Glue Stretch 4 Screener Trade value,S9 as alltime Warriors,139.0,125 to 149
-Glue,1,1 S7f,Walt Frazier,Knicks,PG,7.61,Driver / fouls Elite peri D Combo guard Trade value,faded:Glue,36.0,22 to 46
 Glue,1,1 S7f,Grant Hill,Pistons,SF,7.43,Elite peri D,faded:Scorer/Driver/Glue,41.0,27 to 51
 Glue,1,1 S9,Josh Smith,,PF,7.34,Elite int D 2-way wing Glue Stretch 4 Rolling big Trade value,,133.0,119 to 143
+Glue,1,1,Ron Artest,,SF,6.91,Pure shooter Elite peri D Glue Trade value,,98.0,84 to 108
+Glue,1,1,Michael Cooper,Lakers,SG,6.42,Elite peri D Glue Trade value,,162.0,148 to 172
 Glue,1,1 S9,Elvin Hayes,Wizards,PF,6.4,Elite int D Glue Rolling big Screener Trade value,,105.0,91 to 115
+Glue,1,1,Derrick White,,PG,6.29,Elite peri D Glue Scoring PG Combo guard Trade value,faded:Fouls,267.0,236 to 297
 Glue,1,1 S7,Dirk Nowitzki,Mavericks,PF,6.09,Pure shooter Glue Stretch 4 Screener Trade value,faded:Driver/Fouls,28.0,14 to 38
+Glue,1,1,Toumani Camara,,PF,6.05,Elite peri D Elite int D 2-way wing Glue Stretch 4 Trade value,,236.0,222 to 246
+Glue,1,1,Eddie Jones,Hornets,SG,6.03,Pure shooter Elite peri D Glue Trade value,,75.0,61 to 85
+Glue,1,1,Don Buse,,PG,6.01,Elite peri D Glue Combo guard Trade value,faded:Driver/Fouls/Passer,214.0,200 to 224
 Glue,1,1 S8f,George Gervin,Spurs,SF,5.78,Trade value,faded:Driver/Fouls/Glue,99.0,85 to 109
+Glue,1,1,Ron Harper,,PG,5.64,Elite peri D Glue Combo guard Trade value,faded:Passer,202.0,188 to 212
+Glue,1,1,James Worthy,Lakers,SF,5.35,Elite int D 2-way wing Glue Screener Trade value,faded:Fouls,89.0,75 to 99
+Glue,1,1,OG Anunoby,,SF,5.12,Elite peri D Elite int D 2-way wing Glue Trade value,,111.0,97 to 121
 Glue,1,1 S9,Karl Malone,Jazz,PF,5.08,Elite int D Glue Rolling big Screener Trade value,,92.0,78 to 102
-Glue,1,1 S7f,Ron Harper,,PG,4.7,Elite peri D Combo guard Trade value,faded:Glue/Passer,202.0,188 to 212
+Glue,1,1,Bruce Bowen,Spurs,SF,5.04,Elite peri D Glue Trade value,,114.0,100 to 124
+Glue,1,1,Gerald Wallace,,SF,4.92,Elite peri D 2-way wing Glue Trade value,,130.0,116 to 140
+Glue,1,1,Jaden McDaniels,,SF,4.89,Elite peri D Elite int D 2-way wing Glue Trade value,,151.0,137 to 161
+Glue,1,1,Joe Caldwell,,SG,4.88,Elite peri D Glue Trade value,,262.0,231 to 292
 Glue,1,1 S9,Dolph Schayes,,PF,4.46,Elite int D Glue Stretch 4 Rolling big Screener Trade value,faded:Passer,51.0,37 to 61
-Glue,1,1 S7f,James Worthy,Lakers,SF,4.41,Elite int D 2-way wing Screener Trade value,faded:Fouls/Glue,89.0,75 to 99
+Glue,1,1,Danny Green,2013-14 Spurs,SG,4.36,Elite peri D Glue Trade value,no S7-9 mins,288.0,274 to 298
+Glue,1,1,Jrue Holiday,Pelicans,SG,4.04,Elite peri D Glue Trade value,no S7-9 mins,196.0,182 to 206
+Glue,1,1,Dick Van Arsdale,,SG,3.96,Glue Trade value,faded:Passer,134.0,120 to 144
+Glue,1,1,Alex Caruso,,SF,3.72,Elite peri D Glue Trade value,,270.0,239 to 300
 Glue,1,1 S8f,Elgin Baylor,Lakers,SF,3.57,Elite peri D Elite int D Trade value,faded:Driver/Glue,45.0,31 to 55
+Glue,1,1,Brandon Rush,,SG,3.14,Glue Trade value,no S7-9 mins,1244.0,OVR est
+Glue,1,1,Luol Deng,,SF,2.99,Glue Trade value,,225.0,211 to 235
 Glue,1,1 S8f,Chris Bosh,Raptors,PF,2.03,2-way wing Rolling big,faded:Glue,128.0,114 to 138
 Glue,1,1 S9,Dan Issel,,PF,1.81,Elite int D Glue Rolling big Screener Trade value,,228.0,210 to 255
 Glue,1,1 S9,Jermaine O'Neal,,PF,0.97,Glue Rolling big Screener,,163.0,145 to 190
@@ -329,30 +346,69 @@ Glue,2,2 S9,Larry Bird,Celtics,SF,9.73,2-way wing Glue Trade value,faded:Scorer/
 Glue,2,2 S9,Jaren Jackson Jr.,,C,6.96,Elite int D 2-way wing Glue Stretch 4 Screener Trade value,S9 as alltime Grizzlies,145.0,131 to 155
 Glue,2,2 S9,Bob Pettit,,PF,6.43,Pure shooter Glue Stretch 4 Rolling big Screener Trade value,D<85,54.0,40 to 64
 Glue,2,2 S9,Clyde Drexler,Trail Blazers,SG,5.95,Glue Trade value,faded:Driver/Fouls/Passer,43.0,29 to 53
-Glue,2,2 S9,Ron Artest,,SF,5.41,Pure shooter Elite peri D Glue Trade value,,98.0,84 to 108
+Glue,2,2,Ausar Thompson,,SF,5.56,Elite peri D Elite int D 2-way wing Glue Trade value,,212.0,198 to 222
+Glue,2,2,Larry Nance,Cavaliers,SF,5.39,Elite peri D 2-way wing Glue,S9 as alltime Suns,247.0,233 to 257
 Glue,2,2 S8f,Gary Payton,Thunder,PG,5.17,Elite peri D Combo guard Trade value,faded:Scoring PG/Glue,53.0,39 to 63
+Glue,2,2,Bobby Jones,,SF,5.08,Elite peri D Elite int D 2-way wing Glue Trade value,,200.0,186 to 210
 Glue,2,2 S7f,Penny Hardaway,Magic,PG,5.04,Combo guard Trade value,faded:Driver/Scoring PG/Glue,52.0,38 to 62
 Glue,2,2 S9,Scottie Barnes,,PF,4.96,Elite int D 2-way wing Glue Trade value,faded:Passer,147.0,129 to 174
+Glue,2,2,Tony Allen,,SG,4.73,Elite peri D Glue Trade value,faded:Combo G,251.0,237 to 261
 Glue,2,2 S7f,Dennis Johnson,Suns,PG,4.63,Elite peri D Combo guard Trade value,faded:Driver/Fouls/Glue,88.0,74 to 98
-Glue,2,2 S8,Derrick White,,PG,4.61,Elite peri D Glue Scoring PG Combo guard Trade value,faded:Fouls,267.0,236 to 297
+Glue,2,2,Amen Thompson,,SG,4.58,Elite peri D 2-way wing Glue Trade value,,178.0,164 to 188
 Glue,2,2 S9,Doug Christie,2001-02 Kings,SG,4.5,Pure shooter Elite peri D Glue Trade value,S9 as alltime Raptors,190.0,172 to 217
-Glue,2,2 S8f,Eddie Jones,Hornets,SG,3.94,Pure shooter Elite peri D Trade value,faded:Glue,75.0,61 to 85
+Glue,2,2,Norm Van Lier,,PG,4.27,Elite peri D Glue Trade value,no S7-9 mins,304.0,OVR est
+Glue,2,2,Jerry Sloan,,SG,4.09,Elite peri D Glue Trade value,faded:Fouls,144.0,130 to 154
 Glue,2,2 S9,Dominique Wilkins,Hawks,SF,3.91,Glue Trade value,D<85 faded:Driver,69.0,55 to 79
 Glue,2,2 S9,David Thompson,,SG,3.54,Glue Trade value,,106.0,92 to 116
-Glue,2,2 S8f,Don Buse,,PG,3.42,Elite peri D Combo guard Trade value,faded:Driver/Fouls/Glue,214.0,200 to 224
+Glue,2,2,Dan Roundfield,,PF,3.53,Elite int D 2-way wing Glue Screener Trade value,no S7-9 mins,299.0,OVR est
+Glue,2,2,Paul Pressey,1984-85 Bucks,SG,3.35,Elite peri D Glue Trade value,,329.0,298 to 359
+Glue,2,2,Derek Harper,Mavericks,PG,3.33,Elite peri D Glue Combo guard,faded:Passer,182.0,168 to 192
 Glue,2,2 S9,Brandon Roy,Trail Blazers,SG,3.26,Glue Combo guard,D<85 faded:Driver,81.0,67 to 91
+Glue,2,2,Dyson Daniels,,SF,3.23,Elite peri D Glue Trade value,no S7-9 mins,282.0,268 to 292
+Glue,2,2,Jalen Suggs,,PG,3.09,Elite peri D Glue Combo guard,,290.0,259 to 320
 Glue,2,2 S9,Mikal Bridges,,SG,3.05,Elite peri D Glue Trade value,,250.0,232 to 277
 Glue,2,2 S9,Rick Barry,,SF,2.95,Driver / fouls 2-way wing Glue Trade value,D<85 faded:Passer,66.0,52 to 76
 Glue,2,2 S9,Charlie Scott,,PG,2.86,Driver / fouls Glue Combo guard,D<85,201.0,183 to 228
+Glue,2,2,Luguentz Dort,,SF,2.65,Elite peri D Glue,,287.0,273 to 297
+Glue,2,2,Dan Majerle,,SG,2.6,Elite peri D Glue,,150.0,136 to 160
 Glue,2,2 S7f,Andrei Kirilenko,,PF,2.45,,D<85 faded:Glue/Stretch 4/5/Roller,109.0,95 to 119
-Glue,2,2 S7f,Derek Harper,Mavericks,PG,2.35,Elite peri D Combo guard,faded:Glue/Passer,182.0,168 to 192
+Glue,2,2,Tari Eason,,PF,2.42,2-way wing Glue,no S7-9 mins,320.0,289 to 350
+Glue,2,2,Nate McMillan,,PG,2.4,Elite peri D Glue Trade value,no S7-9 mins,576.0,OVR est
+Glue,2,2,Aaron Gordon,,PF,2.31,2-way wing Glue Stretch 4,D<85,191.0,177 to 201
 Glue,2,2 S8f,Richie Guerin,,SG,2.17,Elite peri D Combo guard,faded:Driver/Fouls/Scoring PG,125.0,111 to 135
+Glue,2,2,Shane Battier,Grizzlies,SF,2.14,Elite peri D Glue Trade value,,172.0,158 to 182
+Glue,2,2,Matisse Thybulle,,SG,1.92,Glue,no S7-9 mins,628.0,OVR est
+Glue,2,2,Shawn Marion,Suns,SF,1.81,2-way wing Glue,D<85 S9 as classic 2002-03 Suns,117.0,103 to 127
+Glue,2,2,Josh Hart,,PF,1.76,Glue,no S7-9 mins,384.0,353 to 414
+Glue,2,2,Lonzo Ball,,PG,1.74,Glue,no S7-9 mins,333.0,315 to 360
+Glue,2,2,Ron Holland,,PF,1.71,2-way wing Glue,D<85 no S7-9 mins,355.0,324 to 385
+Glue,2,2,Doc Rivers,,PG,1.69,Glue,D<85 no S7-9 mins,454.0,423 to 484
 Glue,2,2 S9,Alex English,,SF,1.68,Glue,D<85 faded:Driver,96.0,82 to 106
+Glue,2,2,Keon Ellis,,SG,1.56,Glue,D<85 no S7-9 mins,720.0,OVR est
+Glue,2,2,Dean Wade,,PF,1.53,2-way wing Glue,D<85 no S7-9 mins,507.0,476 to 537
+Glue,2,2,Jack Marin,,SF,1.41,2-way wing Glue,,253.0,239 to 263
+Glue,2,2,Herbert Jones,,SF,1.28,Elite peri D 2-way wing Glue,no S7-9 mins,350.0,319 to 380
+Glue,2,2,Anthony Black,,SG,1.21,Glue,D<85 no S7-9 mins,357.0,326 to 387
 Glue,2,2 S9,Doug Collins,,SG,1.17,Glue,D<85 faded:Shooter/Combo G,174.0,160 to 184
+Glue,2,2,Khris Middleton,Bucks,SF,1.15,Glue,faded:Shooter,164.0,150 to 174
+Glue,2,2,Josh Howard,,SG,0.83,Glue,no S7-9 mins,362.0,OVR est
+Glue,2,2,Andrew Nembhard,,SG,0.78,Glue,no S7-9 mins,440.0,409 to 470
+Glue,2,2,Iman Shumpert,2015-16 Cavaliers,SG,0.77,Glue,D<85 no S7-9 mins,713.0,OVR est
+Glue,2,2,Jamaal Wilkes,,SF,0.76,2-way wing Glue Trade value,no S7-9 mins,307.0,276 to 337
+Glue,2,2,Nickeil Alexander-Walker,,SG,0.57,Glue,D<85 no S7-9 mins,319.0,288 to 349
 Glue,2,2 S7f,Ben Simmons,,PG,0.39,,D<85 faded:Combo G/Glue,121.0,107 to 131
+Glue,2,2,Carter Bryant,,SF,0.29,Glue,D<85 no S7-9 mins,736.0,OVR est
 Glue,2,2 S8f,Glenn Robinson,Bucks,SF,0.29,2-way wing,D<85 faded:Shooter/Glue/Passer,94.0,80 to 104
+Glue,2,2,Larry Hughes,,SG,0.26,Glue,D<85 no S7-9 mins,483.0,452 to 513
+Glue,2,2,Chet Walker,,SF,0.16,Glue,no S7-9 mins,269.0,OVR est
+Glue,2,2,Jerome Kersey,,SF,0.07,Glue,no S7-9 mins,394.0,363 to 424
+Glue,2,2,Mike Holton,,PG,0.02,Glue,D<85 no S7-9 mins,1081.0,OVR est
+Glue,2,2,DeShawn Stevenson,2010-11 Mavericks,SG,0.0,Glue,D<85 no S7-9 mins,790.0,OVR est
 Glue,2,2 S9,Chuck Person,,SF,-0.2,Glue,D<85 faded:Shooter,141.0,123 to 168
 Glue,2,2 S7f,Adrian Dantley,,SF,-0.24,,D<85 faded:Driver/Fouls/Glue,216.0,202 to 226
+Glue,2,2,Isaac Okoro,,SF,-0.53,Glue,D<85 no S7-9 mins,717.0,OVR est
+Glue,2,2,Thabo Sefolosha,,SF,-0.84,Glue,D<85 no S7-9 mins,659.0,OVR est
+Glue,2,2,Kentavious Caldwell-Pope,,SF,-1.07,Glue,D<85 no S7-9 mins,493.0,462 to 523
 Glue,2,2 S8,Tom Chambers,,PF,-1.65,Glue Screener,D<85,309.0,295 to 319
 Int D,1,1,Victor Wembanyama,,C,19.96,Elite int D 2-way wing Stretch 4 Rolling big Trade value,,2.0,1 to 12
 Int D,1,1,Giannis Antetokounmpo,Bucks,SF,19.1,Elite peri D Elite int D 2-way wing Glue Rolling big Trade value,S9 as current,1.0,1 to 11
@@ -393,19 +449,19 @@ Int D,1,1,Chet Holmgren,,PF,6.11,Elite int D Stretch 4 Trade value,,115.0,101 to
 Int D,1,1,Ben Wallace,Pistons,C,6.0,Elite int D Rolling big Screener Trade value,S9 as classic 2003-04 Pistons,183.0,169 to 193
 Int D,1,1,Tyson Chandler,2011-12 Knicks,C,5.87,Elite int D Rolling big Screener Trade value,,223.0,209 to 233
 Int D,1,1,Patrick Ewing,Knicks,C,5.83,Elite int D Rolling big Screener Trade value,,42.0,28 to 52
+Int D,1,1,Bobby Jones,,SF,5.08,Elite peri D Elite int D 2-way wing Glue Trade value,,200.0,186 to 210
 Int D,1,1,Karl Malone,Jazz,PF,5.08,Elite int D Glue Rolling big Screener Trade value,,92.0,78 to 102
 Int D,1,1,Dolph Schayes,,PF,4.46,Elite int D Glue Stretch 4 Rolling big Screener Trade value,faded:Passer,51.0,37 to 61
 Int D,1,1,Dave DeBusschere,1971-72 Knicks,PF,4.35,Elite int D 2-way wing Stretch 4 Rolling big Trade value,S9 as alltime Knicks,143.0,129 to 153
 Int D,1,1,Kevin McHale,Celtics,PF,3.91,Elite int D Rolling big Screener Trade value,,158.0,144 to 168
 Int D,1,1,Dave Cowens,,C,3.59,Elite int D Rolling big Screener Trade value,,136.0,122 to 146
-Int D,1,1,Bobby Jones,,SF,3.58,Elite peri D Elite int D 2-way wing Trade value,,200.0,186 to 210
+Int D,1,1,Dan Roundfield,,PF,3.53,Elite int D 2-way wing Glue Screener Trade value,no S7-9 mins,299.0,OVR est
 Int D,1,1,Dennis Rodman,Bulls,PF,3.09,Elite int D Rolling big Screener Trade value,,173.0,159 to 183
 Int D,1,1,P.J. Brown,1996-97 Heat,C,3.0,Elite int D Rolling big Screener Trade value,,291.0,260 to 321
 Int D,1,1,Joakim Noah,Bulls,C,2.96,Elite int D Rolling big Screener Trade value,,180.0,166 to 190
 Int D,1,1,Maurice Lucas,,PF,2.69,Elite int D Rolling big Screener Trade value,,211.0,197 to 221
 Int D,1,1,Bam Adebayo,,C,2.61,Elite int D 2-way wing Rolling big Trade value,,148.0,134 to 158
 Int D,1,1,Marc Gasol,Grizzlies,C,2.51,Elite int D Rolling big Screener Trade value,,101.0,87 to 111
-Int D,1,1,Dan Roundfield,,PF,2.03,Elite int D 2-way wing Screener Trade value,no S7-9 mins,299.0,OVR est
 Int D,1,1,Al Horford,Hawks,C,1.75,Elite int D Rolling big Trade value,,207.0,193 to 217
 Int D,1,1,Anthony Mason,Hornets,C,0.76,Elite int D 2-way wing Screener Trade value,no S7-9 mins,298.0,OVR est
 Int D,1,1,Paul Millsap,,PF,-0.88,Elite int D Screener Trade value,no S7-9 mins,242.0,OVR est
@@ -416,15 +472,15 @@ Int D,1,1,Charles Oakley,Knicks,PF,-4.25,Elite int D Screener Trade value,no S7-
 Int D,2,2,Hassan Whiteside,,C,9.01,Elite int D Rolling big Trade value,,189.0,175 to 199
 Int D,2,2,Jalen Duren,,C,7.1,Elite int D Rolling big Screener Trade value,,199.0,185 to 209
 Int D,2,2,Bob McAdoo,,C,6.7,Driver / fouls Elite int D Screener Trade value,faded:Roller,77.0,63 to 87
+Int D,2,2,Toumani Camara,,PF,6.05,Elite peri D Elite int D 2-way wing Glue Stretch 4 Trade value,,236.0,222 to 246
 Int D,2,2,Rony Seikaly,,C,5.77,Elite int D Rolling big Screener Trade value,,265.0,251 to 275
+Int D,2,2,Ausar Thompson,,SF,5.56,Elite peri D Elite int D 2-way wing Glue Trade value,,212.0,198 to 222
+Int D,2,2,James Worthy,Lakers,SF,5.35,Elite int D 2-way wing Glue Screener Trade value,faded:Fouls,89.0,75 to 99
+Int D,2,2,OG Anunoby,,SF,5.12,Elite peri D Elite int D 2-way wing Glue Trade value,,111.0,97 to 121
 Int D,2,2,Scottie Barnes,,PF,4.96,Elite int D 2-way wing Glue Trade value,faded:Passer,147.0,129 to 174
-Int D,2,2,James Worthy,Lakers,SF,4.41,Elite int D 2-way wing Screener Trade value,faded:Fouls/Glue,89.0,75 to 99
-Int D,2,2,Ausar Thompson,,SF,4.06,Elite peri D Elite int D 2-way wing Trade value,,212.0,198 to 222
+Int D,2,2,Jaden McDaniels,,SF,4.89,Elite peri D Elite int D 2-way wing Glue Trade value,,151.0,137 to 161
 Int D,2,2,Jarrett Allen,,C,3.98,Elite int D Rolling big,,248.0,230 to 275
 Int D,2,2,Elgin Baylor,Lakers,SF,3.57,Elite peri D Elite int D Trade value,faded:Driver/Glue,45.0,31 to 55
-Int D,2,2,Toumani Camara,,PF,3.3,Elite peri D Elite int D 2-way wing Stretch 4 Trade value,,236.0,222 to 246
-Int D,2,2,OG Anunoby,,SF,2.12,Elite peri D Elite int D 2-way wing Trade value,,111.0,97 to 121
-Int D,2,2,Jaden McDaniels,,SF,1.89,Elite peri D Elite int D 2-way wing Trade value,,151.0,137 to 161
 Int D,2,2,Dan Issel,,PF,1.81,Elite int D Glue Rolling big Screener Trade value,,228.0,210 to 255
 Int D,2,2,Isaiah Stewart,,C,0.01,Elite int D 2-way wing Screener,no S7-9 mins,448.0,417 to 478
 Int D,2,2,Ivica Zubac,,C,-0.1,Elite int D Screener Trade value,no S7-9 mins,273.0,242 to 303
@@ -457,8 +513,8 @@ Passer,1,1 S9,Derrick Rose,Bulls,PG,9.94,Driver / fouls Scoring PG Combo guard T
 Passer,1,1 S9,James Harden,Rockets,SG,9.49,Scoring PG Combo guard Trade value,D<85 faded:Takeover/Driver,39.0,25 to 49
 Passer,1,1 S9,LaMelo Ball,,PG,9.4,Pure shooter Driver / fouls Scoring PG Combo guard,D<85,116.0,98 to 143
 Passer,1,1 S9,Cade Cunningham,,PG,8.78,Scoring PG Combo guard Trade value,D<85,40.0,26 to 50
+Passer,1,1 S9,Walt Frazier,Knicks,PG,8.72,Driver / fouls Elite peri D Glue Combo guard Trade value,,36.0,22 to 46
 Passer,1,1 S9,Luka Doncic,Mavericks,PG,8.18,Combo guard,D<85 S9 as current faded:Driver/Fouls/Scoring PG,34.0,20 to 44
-Passer,1,1 S9,Walt Frazier,Knicks,PG,7.61,Driver / fouls Elite peri D Combo guard Trade value,faded:Glue,36.0,22 to 46
 Passer,1,1 S9,Baron Davis,Pelicans,PG,7.51,Scoring PG Combo guard,faded:Driver/Fouls,61.0,47 to 71
 Passer,1,1 S9,Grant Hill,Pistons,SF,7.43,Elite peri D,faded:Scorer/Driver/Glue,41.0,27 to 51
 Passer,1,1 S9,Damian Lillard,Trail Blazers,PG,6.48,Pure shooter Scoring PG Combo guard Trade value,D<85 faded:Driver,85.0,67 to 112
@@ -481,13 +537,13 @@ Passer,1,1 S9,David Thompson,,SG,3.54,Glue Trade value,,106.0,92 to 116
 Passer,1,1 S9,Tony Parker,Spurs,PG,3.53,Driver / fouls Combo guard Trade value,D<85 faded:Scoring PG,97.0,83 to 107
 Passer,1,1 S9,John Starks,,SG,3.51,Elite peri D Combo guard Trade value,,171.0,153 to 198
 Passer,1,1 S8f,John Stockton,Jazz,PG,3.38,Elite peri D Combo guard Trade value,<6'2 faded:Scoring PG/Passer,71.0,57 to 81
+Passer,1,1 S7f,Derek Harper,Mavericks,PG,3.33,Elite peri D Glue Combo guard,faded:Passer,182.0,168 to 192
 Passer,1,1 S9,Brandon Roy,Trail Blazers,SG,3.26,Glue Combo guard,D<85 faded:Driver,81.0,67 to 91
 Passer,1,1 S9,Charlie Scott,,PG,2.86,Driver / fouls Glue Combo guard,D<85,201.0,183 to 228
 Passer,1,1 S8,Don Ohl,,PG,2.76,Driver / fouls Scoring PG Combo guard,D<85,252.0,221 to 282
 Passer,1,1 S9,Nate Archibald,,PG,2.73,Driver / fouls Combo guard Trade value,D<85 <6'2,161.0,143 to 188
 Passer,1,1 S9,Dave Bing,,PG,2.63,Driver / fouls Scoring PG Combo guard,D<85,181.0,163 to 208
 Passer,1,1 S8,Steve Francis,,PG,2.41,Driver / fouls Scoring PG Combo guard,D<85,166.0,152 to 176
-Passer,1,1 S7f,Derek Harper,Mavericks,PG,2.35,Elite peri D Combo guard,faded:Glue/Passer,182.0,168 to 192
 Passer,1,1 S8,Richie Guerin,,SG,2.17,Elite peri D Combo guard,faded:Driver/Fouls/Scoring PG,125.0,111 to 135
 Passer,1,1 S9,Tyrese Haliburton,Pacers,PG,2.14,Driver / fouls Scoring PG Combo guard,D<85 S9 as current,76.0,62 to 86
 Passer,1,1 S9,Bob Cousy,,PG,2.08,Elite peri D Scoring PG Combo guard Trade value,<6'2 faded:Fouls,79.0,65 to 89
@@ -511,25 +567,25 @@ Passer,2,2 S9,Vince Carter,Raptors,SF,10.4,Driver / fouls Trade value,D<85 faded
 Passer,2,2 S9,Larry Bird,Celtics,SF,9.73,2-way wing Glue Trade value,faded:Scorer/Shooter/Driver,22.0,8 to 32
 Passer,2,2 S9,Jaylen Brown,,SF,8.47,Elite peri D 2-way wing Trade value,faded:Shooter/Fouls,78.0,64 to 88
 Passer,2,2 S9,Donovan Mitchell,,SG,7.25,Combo guard,D<85 faded:Shooter/Driver/Fouls,67.0,53 to 77
+Passer,2,2 S8,Derrick White,,PG,6.29,Elite peri D Glue Scoring PG Combo guard Trade value,faded:Fouls,267.0,236 to 297
+Passer,2,2 S7f,Don Buse,,PG,6.01,Elite peri D Glue Combo guard Trade value,faded:Driver/Fouls/Passer,214.0,200 to 224
 Passer,2,2 S8f,Clyde Drexler,Trail Blazers,SG,5.95,Glue Trade value,faded:Driver/Fouls/Passer,43.0,29 to 53
+Passer,2,2 S8f,Ron Harper,,PG,5.64,Elite peri D Glue Combo guard Trade value,faded:Passer,202.0,188 to 212
 Passer,2,2 S8f,Allan Houston,Knicks,SG,5.58,Pure shooter,D<85 faded:Passer,80.0,66 to 90
 Passer,2,2 S7f,Scottie Barnes,,PF,4.96,Elite int D 2-way wing Glue Trade value,faded:Passer,147.0,129 to 174
-Passer,2,2 S8f,Ron Harper,,PG,4.7,Elite peri D Combo guard Trade value,faded:Glue/Passer,202.0,188 to 212
-Passer,2,2 S8,Derrick White,,PG,4.61,Elite peri D Glue Scoring PG Combo guard Trade value,faded:Fouls,267.0,236 to 297
 Passer,2,2 S9,Kyle Lowry,Raptors,PG,4.61,Pure shooter Scoring PG Combo guard Trade value,<6'2,234.0,216 to 261
 Passer,2,2 S9,Doug Christie,2001-02 Kings,SG,4.5,Pure shooter Elite peri D Glue Trade value,S9 as alltime Raptors,190.0,172 to 217
 Passer,2,2 S8f,Dolph Schayes,,PF,4.46,Elite int D Glue Stretch 4 Rolling big Screener Trade value,faded:Passer,51.0,37 to 61
 Passer,2,2 S9,Pete Maravich,Jazz,SG,4.32,Driver / fouls Combo guard Trade value,D<85 faded:Shooter,62.0,48 to 72
 Passer,2,2 S8f,Sidney Moncrief,Bucks,SG,4.23,Elite peri D Combo guard Trade value,faded:Driver/Fouls/Passer,103.0,89 to 113
+Passer,2,2 S8f,Dick Van Arsdale,,SG,3.96,Glue Trade value,faded:Passer,134.0,120 to 144
 Passer,2,2 S9,Elgin Baylor,Lakers,SF,3.57,Elite peri D Elite int D Trade value,faded:Driver/Glue,45.0,31 to 55
-Passer,2,2 S7f,Don Buse,,PG,3.42,Elite peri D Combo guard Trade value,faded:Driver/Fouls/Glue,214.0,200 to 224
+Passer,2,2 S8,Jalen Suggs,,PG,3.09,Elite peri D Glue Combo guard,,290.0,259 to 320
 Passer,2,2 S9,Mikal Bridges,,SG,3.05,Elite peri D Glue Trade value,,250.0,232 to 277
 Passer,2,2 S8f,Rick Barry,,SF,2.95,Driver / fouls 2-way wing Glue Trade value,D<85 faded:Passer,66.0,52 to 76
-Passer,2,2 S8,Jalen Suggs,,PG,1.92,Elite peri D Combo guard,,290.0,259 to 320
 Passer,2,2 S7f,Rajon Rondo,Celtics,PG,1.21,Elite peri D Combo guard Trade value,<6'2 faded:Passer,168.0,154 to 178
 Passer,2,2 S7f,Pascal Siakam,Pacers,PF,1.18,2-way wing Stretch 4,faded:Passer,113.0,99 to 123
 Passer,2,2 S9,Doug Collins,,SG,1.17,Glue,D<85 faded:Shooter/Combo G,174.0,160 to 184
-Passer,2,2 S8f,Dick Van Arsdale,,SG,1.01,Trade value,faded:Passer,134.0,120 to 144
 Passer,2,2 S8,Geoff Petrie,,SG,0.58,Scoring PG Combo guard,D<85,312.0,281 to 342
 Passer,2,2 S9,Isiah Thomas,Pistons,PG,0.41,Combo guard Trade value,<6'2 faded:Driver/Fouls,169.0,155 to 179
 Passer,2,2 S9,Ben Simmons,,PG,0.39,,D<85 faded:Combo G/Glue,121.0,107 to 131
@@ -550,32 +606,32 @@ Peri D,1,1,Scottie Pippen,Bulls,SF,14.16,Elite peri D 2-way wing Glue Trade valu
 Peri D,1,1,John Havlicek,,SF,12.58,Pure shooter Elite peri D Glue Trade value,,16.0,2 to 26
 Peri D,1,1,Jason Kidd,Nets,PG,10.89,Elite peri D Glue Combo guard Trade value,faded:Driver/Fouls/Scoring PG,49.0,35 to 59
 Peri D,1,1,Klay Thompson,Warriors,SG,8.99,Pure shooter Elite peri D Trade value,faded:Scorer,35.0,21 to 45
+Peri D,1,1,Walt Frazier,Knicks,PG,8.72,Driver / fouls Elite peri D Glue Combo guard Trade value,,36.0,22 to 46
 Peri D,1,1,Draymond Green,2016-17 Warriors,PF,7.98,Elite peri D Elite int D 2-way wing Glue Stretch 4 Screener Trade value,S9 as alltime Warriors,139.0,125 to 149
-Peri D,1,1,Walt Frazier,Knicks,PG,7.61,Driver / fouls Elite peri D Combo guard Trade value,faded:Glue,36.0,22 to 46
+Peri D,1,1,Ron Artest,,SF,6.91,Pure shooter Elite peri D Glue Trade value,,98.0,84 to 108
+Peri D,1,1,Michael Cooper,Lakers,SG,6.42,Elite peri D Glue Trade value,,162.0,148 to 172
+Peri D,1,1,Derrick White,,PG,6.29,Elite peri D Glue Scoring PG Combo guard Trade value,faded:Fouls,267.0,236 to 297
+Peri D,1,1,Ron Harper,,PG,5.64,Elite peri D Glue Combo guard Trade value,faded:Passer,202.0,188 to 212
 Peri D,1,1,Joe Dumars,Pistons,SG,5.56,Elite peri D Scoring PG Combo guard Trade value,faded:Shooter/Driver/Fouls,59.0,45 to 69
-Peri D,1,1,Ron Artest,,SF,5.41,Pure shooter Elite peri D Glue Trade value,,98.0,84 to 108
 Peri D,1,1,Gary Payton,Thunder,PG,5.17,Elite peri D Combo guard Trade value,faded:Scoring PG/Glue,53.0,39 to 63
-Peri D,1,1,Ron Harper,,PG,4.7,Elite peri D Combo guard Trade value,faded:Glue/Passer,202.0,188 to 212
+Peri D,1,1,Bobby Jones,,SF,5.08,Elite peri D Elite int D 2-way wing Glue Trade value,,200.0,186 to 210
+Peri D,1,1,Bruce Bowen,Spurs,SF,5.04,Elite peri D Glue Trade value,,114.0,100 to 124
+Peri D,1,1,Joe Caldwell,,SG,4.88,Elite peri D Glue Trade value,,262.0,231 to 292
+Peri D,1,1,Tony Allen,,SG,4.73,Elite peri D Glue Trade value,faded:Combo G,251.0,237 to 261
 Peri D,1,1,Dennis Johnson,Suns,PG,4.63,Elite peri D Combo guard Trade value,faded:Driver/Fouls/Glue,88.0,74 to 98
-Peri D,1,1,Derrick White,,PG,4.61,Elite peri D Glue Scoring PG Combo guard Trade value,faded:Fouls,267.0,236 to 297
+Peri D,1,1,Amen Thompson,,SG,4.58,Elite peri D 2-way wing Glue Trade value,,178.0,164 to 188
 Peri D,1,1,Doug Christie,2001-02 Kings,SG,4.5,Pure shooter Elite peri D Glue Trade value,S9 as alltime Raptors,190.0,172 to 217
+Peri D,1,1,Danny Green,2013-14 Spurs,SG,4.36,Elite peri D Glue Trade value,no S7-9 mins,288.0,274 to 298
+Peri D,1,1,Norm Van Lier,,PG,4.27,Elite peri D Glue Trade value,no S7-9 mins,304.0,OVR est
 Peri D,1,1,Sidney Moncrief,Bucks,SG,4.23,Elite peri D Combo guard Trade value,faded:Driver/Fouls/Passer,103.0,89 to 113
-Peri D,1,1,Bobby Jones,,SF,3.58,Elite peri D Elite int D 2-way wing Trade value,,200.0,186 to 210
+Peri D,1,1,Jerry Sloan,,SG,4.09,Elite peri D Glue Trade value,faded:Fouls,144.0,130 to 154
+Peri D,1,1,Jrue Holiday,Pelicans,SG,4.04,Elite peri D Glue Trade value,no S7-9 mins,196.0,182 to 206
 Peri D,1,1,John Starks,,SG,3.51,Elite peri D Combo guard Trade value,,171.0,153 to 198
-Peri D,1,1,Michael Cooper,Lakers,SG,3.42,Elite peri D Trade value,,162.0,148 to 172
 Peri D,1,1,John Stockton,Jazz,PG,3.38,Elite peri D Combo guard Trade value,<6'2 faded:Scoring PG/Passer,71.0,57 to 81
-Peri D,1,1,Tony Allen,,SG,3.28,Elite peri D Trade value,faded:Combo G,251.0,237 to 261
-Peri D,1,1,Amen Thompson,,SG,3.08,Elite peri D 2-way wing Trade value,,178.0,164 to 188
-Peri D,1,1,Norm Van Lier,,PG,2.77,Elite peri D Trade value,no S7-9 mins,304.0,OVR est
-Peri D,1,1,Jerry Sloan,,SG,2.64,Elite peri D Trade value,faded:Fouls,144.0,130 to 154
+Peri D,1,1,Paul Pressey,1984-85 Bucks,SG,3.35,Elite peri D Glue Trade value,,329.0,298 to 359
+Peri D,1,1,Dyson Daniels,,SF,3.23,Elite peri D Glue Trade value,no S7-9 mins,282.0,268 to 292
 Peri D,1,1,Cason Wallace,,SG,2.14,Elite peri D Trade value,,259.0,245 to 269
-Peri D,1,1,Bruce Bowen,Spurs,SF,2.04,Elite peri D Trade value,,114.0,100 to 124
-Peri D,1,1,Joe Caldwell,,SG,1.88,Elite peri D Trade value,,262.0,231 to 292
-Peri D,1,1,Paul Pressey,1984-85 Bucks,SG,1.85,Elite peri D Trade value,,329.0,298 to 359
-Peri D,1,1,Dyson Daniels,,SF,1.73,Elite peri D Trade value,no S7-9 mins,282.0,268 to 292
-Peri D,1,1,Danny Green,2013-14 Spurs,SG,1.36,Elite peri D Trade value,no S7-9 mins,288.0,274 to 298
 Peri D,1,1,Rajon Rondo,Celtics,PG,1.21,Elite peri D Combo guard Trade value,<6'2 faded:Passer,168.0,154 to 178
-Peri D,1,1,Jrue Holiday,Pelicans,SG,1.04,Elite peri D Trade value,no S7-9 mins,196.0,182 to 206
 Peri D,1,1,Larry Costello,,PG,0.54,Elite peri D Trade value,<6'2 no S7-9 mins,303.0,OVR est
 Peri D,1,1,Maurice Cheeks,,PG,0.48,Elite peri D Trade value,<6'2 no S7-9 mins,266.0,235 to 296
 Peri D,2,2,Giannis Antetokounmpo,Bucks,SF,19.1,Elite peri D Elite int D 2-way wing Glue Rolling big Trade value,S9 as current,1.0,1 to 11
@@ -586,41 +642,41 @@ Peri D,2,2,Chris Paul,,PG,10.85,Elite peri D Combo guard Trade value,<6'2 faded:
 Peri D,2,2,Julius Erving,Nets,SF,10.36,Driver / fouls Elite peri D 2-way wing Trade value,faded:Scorer,21.0,7 to 31
 Peri D,2,2,Jaylen Brown,,SF,8.47,Elite peri D 2-way wing Trade value,faded:Shooter/Fouls,78.0,64 to 88
 Peri D,2,2,Grant Hill,Pistons,SF,7.43,Elite peri D,faded:Scorer/Driver/Glue,41.0,27 to 51
+Peri D,2,2,Toumani Camara,,PF,6.05,Elite peri D Elite int D 2-way wing Glue Stretch 4 Trade value,,236.0,222 to 246
+Peri D,2,2,Eddie Jones,Hornets,SG,6.03,Pure shooter Elite peri D Glue Trade value,,75.0,61 to 85
 Peri D,2,2,Jo Jo White,,PG,6.03,Elite peri D Combo guard Trade value,faded:Driver/Fouls/Scoring PG,165.0,151 to 175
+Peri D,2,2,Don Buse,,PG,6.01,Elite peri D Glue Combo guard Trade value,faded:Driver/Fouls/Passer,214.0,200 to 224
+Peri D,2,2,Ausar Thompson,,SF,5.56,Elite peri D Elite int D 2-way wing Glue Trade value,,212.0,198 to 222
 Peri D,2,2,Allen Iverson,76ers,PG,5.52,Driver / fouls Elite peri D Combo guard Trade value,<6'2 faded:Scorer/Scoring PG,55.0,41 to 65
+Peri D,2,2,Larry Nance,Cavaliers,SF,5.39,Elite peri D 2-way wing Glue,S9 as alltime Suns,247.0,233 to 257
+Peri D,2,2,OG Anunoby,,SF,5.12,Elite peri D Elite int D 2-way wing Glue Trade value,,111.0,97 to 121
+Peri D,2,2,Gerald Wallace,,SF,4.92,Elite peri D 2-way wing Glue Trade value,,130.0,116 to 140
+Peri D,2,2,Jaden McDaniels,,SF,4.89,Elite peri D Elite int D 2-way wing Glue Trade value,,151.0,137 to 161
 Peri D,2,2,Tim Hardaway,Warriors,PG,4.74,Elite peri D Scoring PG Combo guard Trade value,<6'2,157.0,139 to 184
-Peri D,2,2,Ausar Thompson,,SF,4.06,Elite peri D Elite int D 2-way wing Trade value,,212.0,198 to 222
-Peri D,2,2,Eddie Jones,Hornets,SG,3.94,Pure shooter Elite peri D Trade value,faded:Glue,75.0,61 to 85
-Peri D,2,2,Larry Nance,Cavaliers,SF,3.89,Elite peri D 2-way wing,S9 as alltime Suns,247.0,233 to 257
+Peri D,2,2,Alex Caruso,,SF,3.72,Elite peri D Glue Trade value,,270.0,239 to 300
 Peri D,2,2,Elgin Baylor,Lakers,SF,3.57,Elite peri D Elite int D Trade value,faded:Driver/Glue,45.0,31 to 55
-Peri D,2,2,Don Buse,,PG,3.42,Elite peri D Combo guard Trade value,faded:Driver/Fouls/Glue,214.0,200 to 224
-Peri D,2,2,Toumani Camara,,PF,3.3,Elite peri D Elite int D 2-way wing Stretch 4 Trade value,,236.0,222 to 246
+Peri D,2,2,Derek Harper,Mavericks,PG,3.33,Elite peri D Glue Combo guard,faded:Passer,182.0,168 to 192
+Peri D,2,2,Jalen Suggs,,PG,3.09,Elite peri D Glue Combo guard,,290.0,259 to 320
 Peri D,2,2,Mikal Bridges,,SG,3.05,Elite peri D Glue Trade value,,250.0,232 to 277
 Peri D,2,2,Fat Lever,,PG,2.67,Elite peri D Combo guard Trade value,,140.0,126 to 150
-Peri D,2,2,Derek Harper,Mavericks,PG,2.35,Elite peri D Combo guard,faded:Glue/Passer,182.0,168 to 192
+Peri D,2,2,Luguentz Dort,,SF,2.65,Elite peri D Glue,,287.0,273 to 297
+Peri D,2,2,Dan Majerle,,SG,2.6,Elite peri D Glue,,150.0,136 to 160
+Peri D,2,2,Nate McMillan,,PG,2.4,Elite peri D Glue Trade value,no S7-9 mins,576.0,OVR est
 Peri D,2,2,Richie Guerin,,SG,2.17,Elite peri D Combo guard,faded:Driver/Fouls/Scoring PG,125.0,111 to 135
-Peri D,2,2,OG Anunoby,,SF,2.12,Elite peri D Elite int D 2-way wing Trade value,,111.0,97 to 121
+Peri D,2,2,Shane Battier,Grizzlies,SF,2.14,Elite peri D Glue Trade value,,172.0,158 to 182
 Peri D,2,2,Bob Cousy,,PG,2.08,Elite peri D Scoring PG Combo guard Trade value,<6'2 faded:Fouls,79.0,65 to 89
-Peri D,2,2,Gerald Wallace,,SF,1.92,Elite peri D 2-way wing Trade value,,130.0,116 to 140
-Peri D,2,2,Jalen Suggs,,PG,1.92,Elite peri D Combo guard,,290.0,259 to 320
-Peri D,2,2,Jaden McDaniels,,SF,1.89,Elite peri D Elite int D 2-way wing Trade value,,151.0,137 to 161
 Peri D,2,2,Stephon Castle,,SG,1.56,Elite peri D 2-way wing Trade value,,213.0,195 to 240
 Peri D,2,2,Jalen Williams,,SF,1.29,Elite peri D,S9 as alltime Thunder,87.0,73 to 97
-Peri D,2,2,Luguentz Dort,,SF,1.15,Elite peri D,,287.0,273 to 297
+Peri D,2,2,Herbert Jones,,SF,1.28,Elite peri D 2-way wing Glue,no S7-9 mins,350.0,319 to 380
 Peri D,2,2,Jimmy Butler,Heat,SF,1.13,Elite peri D 2-way wing,,65.0,51 to 75
-Peri D,2,2,Dan Majerle,,SG,1.1,Elite peri D,,150.0,136 to 160
 Peri D,2,2,Paul Arizin,,SF,1.05,Elite peri D Trade value,faded:Shooter/Fouls/Passer,64.0,50 to 74
 Peri D,2,2,Paul Pierce,Celtics,SF,0.93,Elite peri D Trade value,,60.0,46 to 70
-Peri D,2,2,Nate McMillan,,PG,0.9,Elite peri D Trade value,no S7-9 mins,576.0,OVR est
-Peri D,2,2,Alex Caruso,,SF,0.72,Elite peri D Trade value,,270.0,239 to 300
-Peri D,2,2,Shane Battier,Grizzlies,SF,0.64,Elite peri D Trade value,,172.0,158 to 182
 Peri D,2,2,Hal Greer,,SG,0.44,Elite peri D,no S7-9 mins,260.0,242 to 287
 Peri D,2,2,Kris Dunn,,SG,0.27,Elite peri D,no S7-9 mins,562.0,531 to 592
 Peri D,2,2,Mike Conley,Grizzlies,PG,0.27,Elite peri D Scoring PG Combo guard,<6'2,232.0,218 to 242
 Peri D,2,2,Richard Hamilton,Pistons,SG,0.13,Elite peri D,,102.0,84 to 129
 Peri D,2,2,Mookie Blaylock,,PG,-0.02,Elite peri D Trade value,<6'2 no S7-9 mins,300.0,OVR est
 Peri D,2,2,Eric Snow,,PG,-0.14,Elite peri D,no S7-9 mins,457.0,OVR est
-Peri D,2,2,Herbert Jones,,SF,-0.22,Elite peri D 2-way wing,no S7-9 mins,350.0,319 to 380
 Peri D,2,2,Dillon Brooks,,SF,-1.29,Elite peri D,no S7-9 mins,306.0,292 to 316
 Roller,1,1 S9,Giannis Antetokounmpo,Bucks,SF,19.1,Elite peri D Elite int D 2-way wing Glue Rolling big Trade value,S9 as current,1.0,1 to 11
 Roller,1,1 S9,Wilt Chamberlain,Warriors,C,17.78,Elite int D Rolling big Screener Trade value,,14.0,1 to 24
@@ -773,12 +829,12 @@ Scoring PG,1,1 S7,Steve Francis,,PG,2.41,Driver / fouls Scoring PG Combo guard,D
 Scoring PG,1,1 S9,Tyrese Haliburton,Pacers,PG,2.14,Driver / fouls Scoring PG Combo guard,D<85 S9 as current,76.0,62 to 86
 Scoring PG,2,2 S7f,Jason Kidd,Nets,PG,10.89,Elite peri D Glue Combo guard Trade value,faded:Driver/Fouls/Scoring PG,49.0,35 to 59
 Scoring PG,2,2 S9,Cade Cunningham,,PG,8.78,Scoring PG Combo guard Trade value,D<85,40.0,26 to 50
+Scoring PG,2,2 S8,Derrick White,,PG,6.29,Elite peri D Glue Scoring PG Combo guard Trade value,faded:Fouls,267.0,236 to 297
 Scoring PG,2,2 S8f,Gary Payton,Thunder,PG,5.17,Elite peri D Combo guard Trade value,faded:Scoring PG/Glue,53.0,39 to 63
 Scoring PG,2,2 S9,Jamal Murray,,PG,5.17,Pure shooter Scoring PG Combo guard,D<85,159.0,141 to 186
 Scoring PG,2,2 S8f,Penny Hardaway,Magic,PG,5.04,Combo guard Trade value,faded:Driver/Scoring PG/Glue,52.0,38 to 62
 Scoring PG,2,2 S9,Tim Hardaway,Warriors,PG,4.74,Elite peri D Scoring PG Combo guard Trade value,<6'2,157.0,139 to 184
 Scoring PG,2,2 S9,Fred Brown,,PG,4.69,Pure shooter Scoring PG Combo guard,D<85 faded:Scorer/Driver,119.0,101 to 146
-Scoring PG,2,2 S8,Derrick White,,PG,4.61,Elite peri D Glue Scoring PG Combo guard Trade value,faded:Fouls,267.0,236 to 297
 Scoring PG,2,2 S9,Kyle Lowry,Raptors,PG,4.61,Pure shooter Scoring PG Combo guard Trade value,<6'2,234.0,216 to 261
 Scoring PG,2,2 S7f,Tony Parker,Spurs,PG,3.53,Driver / fouls Combo guard Trade value,D<85 faded:Scoring PG,97.0,83 to 107
 Scoring PG,2,2 S8f,John Stockton,Jazz,PG,3.38,Elite peri D Combo guard Trade value,<6'2 faded:Scoring PG/Passer,71.0,57 to 81
@@ -869,15 +925,15 @@ Screener,2,2,Bob McAdoo,,C,6.7,Driver / fouls Elite int D Screener Trade value,f
 Screener,2,2,Bob Pettit,,PF,6.43,Pure shooter Glue Stretch 4 Rolling big Screener Trade value,D<85,54.0,40 to 64
 Screener,2,2,Dirk Nowitzki,Mavericks,PF,6.09,Pure shooter Glue Stretch 4 Screener Trade value,faded:Driver/Fouls,28.0,14 to 38
 Screener,2,2,Tyson Chandler,2011-12 Knicks,C,5.87,Elite int D Rolling big Screener Trade value,,223.0,209 to 233
+Screener,2,2,James Worthy,Lakers,SF,5.35,Elite int D 2-way wing Glue Screener Trade value,faded:Fouls,89.0,75 to 99
 Screener,2,2,Dolph Schayes,,PF,4.46,Elite int D Glue Stretch 4 Rolling big Screener Trade value,faded:Passer,51.0,37 to 61
-Screener,2,2,James Worthy,Lakers,SF,4.41,Elite int D 2-way wing Screener Trade value,faded:Fouls/Glue,89.0,75 to 99
 Screener,2,2,Kevin McHale,Celtics,PF,3.91,Elite int D Rolling big Screener Trade value,,158.0,144 to 168
 Screener,2,2,Rik Smits,,C,3.63,Rolling big Screener,,239.0,225 to 249
+Screener,2,2,Dan Roundfield,,PF,3.53,Elite int D 2-way wing Glue Screener Trade value,no S7-9 mins,299.0,OVR est
 Screener,2,2,Walker Kessler,,C,3.32,Rolling big Screener,D<85,284.0,253 to 314
 Screener,2,2,Dennis Rodman,Bulls,PF,3.09,Elite int D Rolling big Screener Trade value,,173.0,159 to 183
 Screener,2,2,P.J. Brown,1996-97 Heat,C,3.0,Elite int D Rolling big Screener Trade value,,291.0,260 to 321
 Screener,2,2,Joakim Noah,Bulls,C,2.96,Elite int D Rolling big Screener Trade value,,180.0,166 to 190
-Screener,2,2,Dan Roundfield,,PF,2.03,Elite int D 2-way wing Screener Trade value,no S7-9 mins,299.0,OVR est
 Screener,2,2,Arvydas Sabonis,Trail Blazers,C,1.2,Rolling big Screener,D<85,215.0,201 to 225
 Screener,2,2,Jermaine O'Neal,,PF,0.97,Glue Rolling big Screener,,163.0,145 to 190
 Screener,2,2,Vlade Divac,Kings,C,0.2,Rolling big Screener,D<85,311.0,280 to 341
@@ -949,22 +1005,22 @@ Shooter,2,2 S7f,Vince Carter,Raptors,SF,10.4,Driver / fouls Trade value,D<85 fad
 Shooter,2,2 S8f,Larry Bird,Celtics,SF,9.73,2-way wing Glue Trade value,faded:Scorer/Shooter/Driver,22.0,8 to 32
 Shooter,2,2 S7f,Jaylen Brown,,SF,8.47,Elite peri D 2-way wing Trade value,faded:Shooter/Fouls,78.0,64 to 88
 Shooter,2,2 S9,Devin Booker,Suns,SG,7.0,Pure shooter,D<85 S9 as current faded:Driver/Combo G,44.0,30 to 54
+Shooter,2,2 S9,Ron Artest,,SF,6.91,Pure shooter Elite peri D Glue Trade value,,98.0,84 to 108
 Shooter,2,2 S9,Dirk Nowitzki,Mavericks,PF,6.09,Pure shooter Glue Stretch 4 Screener Trade value,faded:Driver/Fouls,28.0,14 to 38
+Shooter,2,2 S9,Eddie Jones,Hornets,SG,6.03,Pure shooter Elite peri D Glue Trade value,,75.0,61 to 85
 Shooter,2,2 S8f,Kyrie Irving,Cavaliers,PG,5.74,Driver / fouls Combo guard Trade value,D<85 faded:Shooter/Scoring PG,48.0,34 to 58
 Shooter,2,2 S8f,Joe Dumars,Pistons,SG,5.56,Elite peri D Scoring PG Combo guard Trade value,faded:Shooter/Driver/Fouls,59.0,45 to 69
-Shooter,2,2 S9,Ron Artest,,SF,5.41,Pure shooter Elite peri D Glue Trade value,,98.0,84 to 108
 Shooter,2,2 S9,Jamal Murray,,PG,5.17,Pure shooter Scoring PG Combo guard,D<85,159.0,141 to 186
 Shooter,2,2 S9,Fred Brown,,PG,4.69,Pure shooter Scoring PG Combo guard,D<85 faded:Scorer/Driver,119.0,101 to 146
 Shooter,2,2 S9,Kyle Lowry,Raptors,PG,4.61,Pure shooter Scoring PG Combo guard Trade value,<6'2,234.0,216 to 261
 Shooter,2,2 S9,Doug Christie,2001-02 Kings,SG,4.5,Pure shooter Elite peri D Glue Trade value,S9 as alltime Raptors,190.0,172 to 217
 Shooter,2,2 S7f,Pete Maravich,Jazz,SG,4.32,Driver / fouls Combo guard Trade value,D<85 faded:Shooter,62.0,48 to 72
-Shooter,2,2 S9,Eddie Jones,Hornets,SG,3.94,Pure shooter Elite peri D Trade value,faded:Glue,75.0,61 to 85
 Shooter,2,2 S7f,Doug Collins,,SG,1.17,Glue,D<85 faded:Shooter/Combo G,174.0,160 to 184
+Shooter,2,2 S8f,Khris Middleton,Bucks,SF,1.15,Glue,faded:Shooter,164.0,150 to 174
 Shooter,2,2 S8f,Paul Arizin,,SF,1.05,Elite peri D Trade value,faded:Shooter/Fouls/Passer,64.0,50 to 74
 Shooter,2,2 S9,Michael Redd,,SG,0.4,Pure shooter,D<85,137.0,123 to 147
 Shooter,2,2 S7f,Glenn Robinson,Bucks,SF,0.29,2-way wing,D<85 faded:Shooter/Glue/Passer,94.0,80 to 104
 Shooter,2,2 S8,Michael Finley,,SF,0.15,Pure shooter Driver / fouls,D<85,175.0,161 to 185
-Shooter,2,2 S8f,Khris Middleton,Bucks,SF,-0.18,,faded:Shooter,164.0,150 to 174
 Shooter,2,2 S7f,Chuck Person,,SF,-0.2,Glue,D<85 faded:Shooter,141.0,123 to 168
 Shooter,2,2 S9,Peja Stojakovic,2001-02 Kings,SF,-0.48,Pure shooter,D<85 S9 as alltime Kings,177.0,163 to 187
 Shooter,2,2 S8,Rashard Lewis,,PF,-0.49,Pure shooter Stretch 4,D<85,179.0,165 to 189
@@ -995,48 +1051,50 @@ Speed,1,1,Vince Carter,Raptors,SF,10.4,Driver / fouls Trade value,D<85 faded:Tak
 Speed,1,1,Julius Erving,Nets,SF,10.36,Driver / fouls Elite peri D 2-way wing Trade value,faded:Scorer,21.0,7 to 31
 Speed,1,1,Derrick Rose,Bulls,PG,9.94,Driver / fouls Scoring PG Combo guard Trade value,D<85 faded:Takeover,30.0,16 to 40
 Speed,1,1,James Harden,Rockets,SG,9.49,Scoring PG Combo guard Trade value,D<85 faded:Takeover/Driver,39.0,25 to 49
-Speed,1,1,Walt Frazier,Knicks,PG,7.61,Driver / fouls Elite peri D Combo guard Trade value,faded:Glue,36.0,22 to 46
+Speed,1,1,Walt Frazier,Knicks,PG,8.72,Driver / fouls Elite peri D Glue Combo guard Trade value,,36.0,22 to 46
 Speed,1,1,Baron Davis,Pelicans,PG,7.51,Scoring PG Combo guard,faded:Driver/Fouls,61.0,47 to 71
 Speed,1,1,Grant Hill,Pistons,SF,7.43,Elite peri D,faded:Scorer/Driver/Glue,41.0,27 to 51
 Speed,1,1,Donovan Mitchell,,SG,7.25,Combo guard,D<85 faded:Shooter/Driver/Fouls,67.0,53 to 77
 Speed,1,1,Damian Lillard,Trail Blazers,PG,6.48,Pure shooter Scoring PG Combo guard Trade value,D<85 faded:Driver,85.0,67 to 112
+Speed,1,1,Derrick White,,PG,6.29,Elite peri D Glue Scoring PG Combo guard Trade value,faded:Fouls,267.0,236 to 297
 Speed,1,1,Jo Jo White,,PG,6.03,Elite peri D Combo guard Trade value,faded:Driver/Fouls/Scoring PG,165.0,151 to 175
 Speed,1,1,Clyde Drexler,Trail Blazers,SG,5.95,Glue Trade value,faded:Driver/Fouls/Passer,43.0,29 to 53
 Speed,1,1,George Gervin,Spurs,SF,5.78,Trade value,faded:Driver/Fouls/Glue,99.0,85 to 109
 Speed,1,1,Kyrie Irving,Cavaliers,PG,5.74,Driver / fouls Combo guard Trade value,D<85 faded:Shooter/Scoring PG,48.0,34 to 58
+Speed,1,1,Ausar Thompson,,SF,5.56,Elite peri D Elite int D 2-way wing Glue Trade value,,212.0,198 to 222
 Speed,1,1,Allen Iverson,76ers,PG,5.52,Driver / fouls Elite peri D Combo guard Trade value,<6'2 faded:Scorer/Scoring PG,55.0,41 to 65
 Speed,1,1,Gary Payton,Thunder,PG,5.17,Elite peri D Combo guard Trade value,faded:Scoring PG/Glue,53.0,39 to 63
 Speed,1,1,Penny Hardaway,Magic,PG,5.04,Combo guard Trade value,faded:Driver/Scoring PG/Glue,52.0,38 to 62
+Speed,1,1,Gerald Wallace,,SF,4.92,Elite peri D 2-way wing Glue Trade value,,130.0,116 to 140
 Speed,1,1,Tim Hardaway,Warriors,PG,4.74,Elite peri D Scoring PG Combo guard Trade value,<6'2,157.0,139 to 184
 Speed,1,1,Fred Brown,,PG,4.69,Pure shooter Scoring PG Combo guard,D<85 faded:Scorer/Driver,119.0,101 to 146
 Speed,1,1,Dennis Johnson,Suns,PG,4.63,Elite peri D Combo guard Trade value,faded:Driver/Fouls/Glue,88.0,74 to 98
-Speed,1,1,Derrick White,,PG,4.61,Elite peri D Glue Scoring PG Combo guard Trade value,faded:Fouls,267.0,236 to 297
+Speed,1,1,Amen Thompson,,SG,4.58,Elite peri D 2-way wing Glue Trade value,,178.0,164 to 188
 Speed,1,1,Randy Smith,,SG,4.54,,D<85 no S7-9 mins,245.0,OVR est
 Speed,1,1,Pete Maravich,Jazz,SG,4.32,Driver / fouls Combo guard Trade value,D<85 faded:Shooter,62.0,48 to 72
+Speed,1,1,Norm Van Lier,,PG,4.27,Elite peri D Glue Trade value,no S7-9 mins,304.0,OVR est
 Speed,1,1,Sidney Moncrief,Bucks,SG,4.23,Elite peri D Combo guard Trade value,faded:Driver/Fouls/Passer,103.0,89 to 113
-Speed,1,1,Ausar Thompson,,SF,4.06,Elite peri D Elite int D 2-way wing Trade value,,212.0,198 to 222
 Speed,1,1,Dominique Wilkins,Hawks,SF,3.91,Glue Trade value,D<85 faded:Driver,69.0,55 to 79
 Speed,1,1,Elgin Baylor,Lakers,SF,3.57,Elite peri D Elite int D Trade value,faded:Driver/Glue,45.0,31 to 55
 Speed,1,1,Mitch Richmond,Kings,SG,3.55,Pure shooter Trade value,D<85 faded:Takeover/Scorer/Fouls,38.0,24 to 48
 Speed,1,1,David Thompson,,SG,3.54,Glue Trade value,,106.0,92 to 116
 Speed,1,1,Tony Parker,Spurs,PG,3.53,Driver / fouls Combo guard Trade value,D<85 faded:Scoring PG,97.0,83 to 107
 Speed,1,1,John Stockton,Jazz,PG,3.38,Elite peri D Combo guard Trade value,<6'2 faded:Scoring PG/Passer,71.0,57 to 81
+Speed,1,1,Derek Harper,Mavericks,PG,3.33,Elite peri D Glue Combo guard,faded:Passer,182.0,168 to 192
 Speed,1,1,Brandon Roy,Trail Blazers,SG,3.26,Glue Combo guard,D<85 faded:Driver,81.0,67 to 91
-Speed,1,1,Amen Thompson,,SG,3.08,Elite peri D 2-way wing Trade value,,178.0,164 to 188
+Speed,1,1,Jalen Suggs,,PG,3.09,Elite peri D Glue Combo guard,,290.0,259 to 320
 Speed,1,1,Rick Barry,,SF,2.95,Driver / fouls 2-way wing Glue Trade value,D<85 faded:Passer,66.0,52 to 76
 Speed,1,1,Charlie Scott,,PG,2.86,Driver / fouls Glue Combo guard,D<85,201.0,183 to 228
-Speed,1,1,Norm Van Lier,,PG,2.77,Elite peri D Trade value,no S7-9 mins,304.0,OVR est
 Speed,1,1,Nate Archibald,,PG,2.73,Driver / fouls Combo guard Trade value,D<85 <6'2,161.0,143 to 188
 Speed,1,1,Fat Lever,,PG,2.67,Elite peri D Combo guard Trade value,,140.0,126 to 150
 Speed,1,1,Dave Bing,,PG,2.63,Driver / fouls Scoring PG Combo guard,D<85,181.0,163 to 208
 Speed,1,1,Steve Francis,,PG,2.41,Driver / fouls Scoring PG Combo guard,D<85,166.0,152 to 176
-Speed,1,1,Derek Harper,Mavericks,PG,2.35,Elite peri D Combo guard,faded:Glue/Passer,182.0,168 to 192
 Speed,1,1,Richie Guerin,,SG,2.17,Elite peri D Combo guard,faded:Driver/Fouls/Scoring PG,125.0,111 to 135
 Speed,1,1,Bob Cousy,,PG,2.08,Elite peri D Scoring PG Combo guard Trade value,<6'2 faded:Fouls,79.0,65 to 89
 Speed,1,1,John Wall,,PG,2.05,Combo guard,,138.0,124 to 148
-Speed,1,1,Gerald Wallace,,SF,1.92,Elite peri D 2-way wing Trade value,,130.0,116 to 140
-Speed,1,1,Jalen Suggs,,PG,1.92,Elite peri D Combo guard,,290.0,259 to 320
 Speed,1,1,Tyrese Maxey,,PG,1.91,,D<85 no S7-9 mins,122.0,108 to 132
+Speed,1,1,Lonzo Ball,,PG,1.74,Glue,no S7-9 mins,333.0,315 to 360
+Speed,1,1,Ron Holland,,PF,1.71,2-way wing Glue,D<85 no S7-9 mins,355.0,324 to 385
 Speed,1,1,Alex English,,SF,1.68,Glue,D<85 faded:Driver,96.0,82 to 106
 Speed,1,1,World B. Free,Clippers,PG,1.34,Driver / fouls Combo guard,D<85,238.0,220 to 265
 Speed,1,1,Jalen Williams,,SF,1.29,Elite peri D,S9 as alltime Thunder,87.0,73 to 97
@@ -1046,10 +1104,9 @@ Speed,1,1,Ja Morant,Grizzlies,PG,0.86,Combo guard,D<85,86.0,72 to 96
 Speed,1,1,Larry Costello,,PG,0.54,Elite peri D Trade value,<6'2 no S7-9 mins,303.0,OVR est
 Speed,1,1,Hal Greer,,SG,0.44,Elite peri D,no S7-9 mins,260.0,242 to 287
 Speed,1,1,Isiah Thomas,Pistons,PG,0.41,Combo guard Trade value,<6'2 faded:Driver/Fouls,169.0,155 to 179
+Speed,1,1,Carter Bryant,,SF,0.29,Glue,D<85 no S7-9 mins,736.0,OVR est
 Speed,1,1,Glenn Robinson,Bucks,SF,0.29,2-way wing,D<85 faded:Shooter/Glue/Passer,94.0,80 to 104
 Speed,1,1,Mike Conley,Grizzlies,PG,0.27,Elite peri D Scoring PG Combo guard,<6'2,232.0,218 to 242
-Speed,1,1,Lonzo Ball,,PG,0.24,,no S7-9 mins,333.0,315 to 360
-Speed,1,1,Ron Holland,,PF,0.21,2-way wing,D<85 no S7-9 mins,355.0,324 to 385
 Speed,1,1,Otis Birdsong,Kings,SG,0.08,,no S7-9 mins,488.0,457 to 518
 Speed,1,1,Mookie Blaylock,,PG,-0.02,Elite peri D Trade value,<6'2 no S7-9 mins,300.0,OVR est
 Speed,1,1,Louie Dampier,,PG,-0.05,,<6'2 no S7-9 mins,365.0,334 to 395
@@ -1068,7 +1125,6 @@ Speed,1,1,Maliq Brown,,PF,-0.92,,D<85 no S7-9 mins,1301.0,OVR est
 Speed,1,1,Rolando Blackman,,SG,-0.97,,D<85 no S7-9 mins,377.0,346 to 407
 Speed,1,1,Donte DiVincenzo,,PG,-1.06,,D<85 no S7-9 mins,351.0,320 to 381
 Speed,1,1,Reggie Jackson,,PG,-1.16,,D<85 no S7-9 mins,1239.0,OVR est
-Speed,1,1,Carter Bryant,,SF,-1.21,,D<85 no S7-9 mins,736.0,OVR est
 Speed,1,1,Quentin Grimes,,SG,-1.21,,D<85 no S7-9 mins,634.0,OVR est
 Speed,1,1,Kerry Kittles,,SG,-1.22,,D<85 no S7-9 mins,430.0,OVR est
 Speed,1,1,Eric Maynor,,PG,-1.28,,D<85 no S7-9 mins,1310.0,OVR est
@@ -1201,65 +1257,69 @@ Speed,2,2,Luka Doncic,Mavericks,PG,8.18,Combo guard,D<85 S9 as current faded:Dri
 Speed,2,2,Draymond Green,2016-17 Warriors,PF,7.98,Elite peri D Elite int D 2-way wing Glue Stretch 4 Screener Trade value,S9 as alltime Warriors,139.0,125 to 149
 Speed,2,2,Josh Smith,,PF,7.34,Elite int D 2-way wing Glue Stretch 4 Rolling big Trade value,,133.0,119 to 143
 Speed,2,2,Devin Booker,Suns,SG,7.0,Pure shooter,D<85 S9 as current faded:Driver/Combo G,44.0,30 to 54
+Speed,2,2,Ron Artest,,SF,6.91,Pure shooter Elite peri D Glue Trade value,,98.0,84 to 108
 Speed,2,2,Bob McAdoo,,C,6.7,Driver / fouls Elite int D Screener Trade value,faded:Roller,77.0,63 to 87
+Speed,2,2,Eddie Jones,Hornets,SG,6.03,Pure shooter Elite peri D Glue Trade value,,75.0,61 to 85
+Speed,2,2,Don Buse,,PG,6.01,Elite peri D Glue Combo guard Trade value,faded:Driver/Fouls/Passer,214.0,200 to 224
 Speed,2,2,Allan Houston,Knicks,SG,5.58,Pure shooter,D<85 faded:Passer,80.0,66 to 90
 Speed,2,2,Joe Dumars,Pistons,SG,5.56,Elite peri D Scoring PG Combo guard Trade value,faded:Shooter/Driver/Fouls,59.0,45 to 69
-Speed,2,2,Ron Artest,,SF,5.41,Pure shooter Elite peri D Glue Trade value,,98.0,84 to 108
+Speed,2,2,James Worthy,Lakers,SF,5.35,Elite int D 2-way wing Glue Screener Trade value,faded:Fouls,89.0,75 to 99
 Speed,2,2,Sam Jones,,SG,5.35,,no S7-9 mins,208.0,OVR est
 Speed,2,2,Jamal Murray,,PG,5.17,Pure shooter Scoring PG Combo guard,D<85,159.0,141 to 186
 Speed,2,2,Shawn Kemp,1995-96 SuperSonics,PF,5.13,Rolling big,D<85 S9 as alltime Thunder,192.0,178 to 202
+Speed,2,2,OG Anunoby,,SF,5.12,Elite peri D Elite int D 2-way wing Glue Trade value,,111.0,97 to 121
 Speed,2,2,Karl Malone,Jazz,PF,5.08,Elite int D Glue Rolling big Screener Trade value,,92.0,78 to 102
+Speed,2,2,Bruce Bowen,Spurs,SF,5.04,Elite peri D Glue Trade value,,114.0,100 to 124
 Speed,2,2,Scottie Barnes,,PF,4.96,Elite int D 2-way wing Glue Trade value,faded:Passer,147.0,129 to 174
+Speed,2,2,Jaden McDaniels,,SF,4.89,Elite peri D Elite int D 2-way wing Glue Trade value,,151.0,137 to 161
+Speed,2,2,Joe Caldwell,,SG,4.88,Elite peri D Glue Trade value,,262.0,231 to 292
+Speed,2,2,Tony Allen,,SG,4.73,Elite peri D Glue Trade value,faded:Combo G,251.0,237 to 261
 Speed,2,2,Kyle Lowry,Raptors,PG,4.61,Pure shooter Scoring PG Combo guard Trade value,<6'2,234.0,216 to 261
 Speed,2,2,Gail Goodrich,,SG,4.45,Pure shooter Combo guard Trade value,<6'2,149.0,135 to 159
-Speed,2,2,James Worthy,Lakers,SF,4.41,Elite int D 2-way wing Screener Trade value,faded:Fouls/Glue,89.0,75 to 99
 Speed,2,2,Jalen Brunson,,PG,4.33,Scoring PG Combo guard Trade value,D<85 faded:Driver,107.0,93 to 117
 Speed,2,2,Jerry Stackhouse,,SG,4.13,Driver / fouls,D<85 faded:Scorer,93.0,79 to 103
+Speed,2,2,Jerry Sloan,,SG,4.09,Elite peri D Glue Trade value,faded:Fouls,144.0,130 to 154
 Speed,2,2,Manu Ginobili,Spurs,SG,4.08,Combo guard,D<85 faded:Fouls,108.0,94 to 118
-Speed,2,2,Eddie Jones,Hornets,SG,3.94,Pure shooter Elite peri D Trade value,faded:Glue,75.0,61 to 85
+Speed,2,2,Jrue Holiday,Pelicans,SG,4.04,Elite peri D Glue Trade value,no S7-9 mins,196.0,182 to 206
+Speed,2,2,Alex Caruso,,SF,3.72,Elite peri D Glue Trade value,,270.0,239 to 300
+Speed,2,2,Dan Roundfield,,PF,3.53,Elite int D 2-way wing Glue Screener Trade value,no S7-9 mins,299.0,OVR est
 Speed,2,2,John Starks,,SG,3.51,Elite peri D Combo guard Trade value,,171.0,153 to 198
 Speed,2,2,Chris Mullin,Warriors,SF,3.46,Pure shooter Trade value,,50.0,36 to 60
-Speed,2,2,Don Buse,,PG,3.42,Elite peri D Combo guard Trade value,faded:Driver/Fouls/Glue,214.0,200 to 224
 Speed,2,2,Wes Unseld,,C,3.42,Rolling big Screener Trade value,,153.0,139 to 163
-Speed,2,2,Tony Allen,,SG,3.28,Elite peri D Trade value,faded:Combo G,251.0,237 to 261
+Speed,2,2,Dyson Daniels,,SF,3.23,Elite peri D Glue Trade value,no S7-9 mins,282.0,268 to 292
 Speed,2,2,Dennis Rodman,Bulls,PF,3.09,Elite int D Rolling big Screener Trade value,,173.0,159 to 183
 Speed,2,2,Mikal Bridges,,SG,3.05,Elite peri D Glue Trade value,,250.0,232 to 277
 Speed,2,2,Don Ohl,,PG,2.76,Driver / fouls Scoring PG Combo guard,D<85,252.0,221 to 282
 Speed,2,2,Chris Webber,Kings,PF,2.7,Rolling big,D<85,95.0,81 to 105
-Speed,2,2,Jerry Sloan,,SG,2.64,Elite peri D Trade value,faded:Fouls,144.0,130 to 154
+Speed,2,2,Luguentz Dort,,SF,2.65,Elite peri D Glue,,287.0,273 to 297
 Speed,2,2,Cooper Flagg,,SF,2.47,2-way wing,D<85,156.0,142 to 166
 Speed,2,2,Andrei Kirilenko,,PF,2.45,,D<85 faded:Glue/Stretch 4/5/Roller,109.0,95 to 119
+Speed,2,2,Tari Eason,,PF,2.42,2-way wing Glue,no S7-9 mins,320.0,289 to 350
+Speed,2,2,Nate McMillan,,PG,2.4,Elite peri D Glue Trade value,no S7-9 mins,576.0,OVR est
 Speed,2,2,Tyrese Haliburton,Pacers,PG,2.14,Driver / fouls Scoring PG Combo guard,D<85 S9 as current,76.0,62 to 86
-Speed,2,2,OG Anunoby,,SF,2.12,Elite peri D Elite int D 2-way wing Trade value,,111.0,97 to 121
-Speed,2,2,Bruce Bowen,Spurs,SF,2.04,Elite peri D Trade value,,114.0,100 to 124
-Speed,2,2,Dan Roundfield,,PF,2.03,Elite int D 2-way wing Screener Trade value,no S7-9 mins,299.0,OVR est
 Speed,2,2,Steve Nash,2004-05 Suns,PG,1.99,Scoring PG Combo guard Trade value,D<85 S9 as alltime Suns,74.0,60 to 84
-Speed,2,2,Jaden McDaniels,,SF,1.89,Elite peri D Elite int D 2-way wing Trade value,,151.0,137 to 161
-Speed,2,2,Joe Caldwell,,SG,1.88,Elite peri D Trade value,,262.0,231 to 292
-Speed,2,2,Dyson Daniels,,SF,1.73,Elite peri D Trade value,no S7-9 mins,282.0,268 to 292
+Speed,2,2,Josh Hart,,PF,1.76,Glue,no S7-9 mins,384.0,353 to 414
+Speed,2,2,Doc Rivers,,PG,1.69,Glue,D<85 no S7-9 mins,454.0,423 to 484
+Speed,2,2,Keon Ellis,,SG,1.56,Glue,D<85 no S7-9 mins,720.0,OVR est
 Speed,2,2,Stephon Castle,,SG,1.56,Elite peri D 2-way wing Trade value,,213.0,195 to 240
+Speed,2,2,Jack Marin,,SF,1.41,2-way wing Glue,,253.0,239 to 263
 Speed,2,2,Earl Monroe,Wizards,PG,1.28,Driver / fouls Combo guard,D<85,240.0,222 to 267
-Speed,2,2,Luguentz Dort,,SF,1.15,Elite peri D,,287.0,273 to 297
 Speed,2,2,Jimmy Butler,Heat,SF,1.13,Elite peri D 2-way wing,,65.0,51 to 75
-Speed,2,2,Jrue Holiday,Pelicans,SG,1.04,Elite peri D Trade value,no S7-9 mins,196.0,182 to 206
 Speed,2,2,Paul Pierce,Celtics,SF,0.93,Elite peri D Trade value,,60.0,46 to 70
-Speed,2,2,Tari Eason,,PF,0.92,2-way wing,no S7-9 mins,320.0,289 to 350
-Speed,2,2,Nate McMillan,,PG,0.9,Elite peri D Trade value,no S7-9 mins,576.0,OVR est
+Speed,2,2,Josh Howard,,SG,0.83,Glue,no S7-9 mins,362.0,OVR est
 Speed,2,2,Dell Curry,,SG,0.78,Pure shooter,D<85 faded:Scorer/Driver/Fouls,110.0,96 to 120
+Speed,2,2,Iman Shumpert,2015-16 Cavaliers,SG,0.77,Glue,D<85 no S7-9 mins,713.0,OVR est
 Speed,2,2,Anthony Mason,Hornets,C,0.76,Elite int D 2-way wing Screener Trade value,no S7-9 mins,298.0,OVR est
+Speed,2,2,Jamaal Wilkes,,SF,0.76,2-way wing Glue Trade value,no S7-9 mins,307.0,276 to 337
 Speed,2,2,Walter Davis,,SG,0.73,,D<85,198.0,180 to 225
-Speed,2,2,Alex Caruso,,SF,0.72,Elite peri D Trade value,,270.0,239 to 300
 Speed,2,2,Geoff Petrie,,SG,0.58,Scoring PG Combo guard,D<85,312.0,281 to 342
 Speed,2,2,Maurice Cheeks,,PG,0.48,Elite peri D Trade value,<6'2 no S7-9 mins,266.0,235 to 296
 Speed,2,2,Michael Redd,,SG,0.4,Pure shooter,D<85,137.0,123 to 147
 Speed,2,2,Ben Simmons,,PG,0.39,,D<85 faded:Combo G/Glue,121.0,107 to 131
 Speed,2,2,Kris Dunn,,SG,0.27,Elite peri D,no S7-9 mins,562.0,531 to 592
-Speed,2,2,Josh Hart,,PF,0.26,,no S7-9 mins,384.0,353 to 414
-Speed,2,2,Doc Rivers,,PG,0.19,,D<85 no S7-9 mins,454.0,423 to 484
+Speed,2,2,Chet Walker,,SF,0.16,Glue,no S7-9 mins,269.0,OVR est
 Speed,2,2,Michael Finley,,SF,0.15,Pure shooter Driver / fouls,D<85,175.0,161 to 185
-Speed,2,2,Keon Ellis,,SG,0.06,,D<85 no S7-9 mins,720.0,OVR est
 Speed,2,2,Dejounte Murray,,SG,0.02,Combo guard,D<85,286.0,255 to 316
-Speed,2,2,Jack Marin,,SF,-0.09,2-way wing,,253.0,239 to 263
 Speed,2,2,Eric Snow,,PG,-0.14,Elite peri D,no S7-9 mins,457.0,OVR est
 Speed,2,2,Morris Peterson,,SG,-0.27,,D<85 faded:Combo G,204.0,190 to 214
 Speed,2,2,Vernon Maxwell,,SG,-0.39,,D<85 no S7-9 mins,395.0,364 to 425
@@ -1273,17 +1333,15 @@ Speed,2,2,Kelenna Azubuike,,SG,-0.61,,D<85 no S7-9 mins,935.0,OVR est
 Speed,2,2,Collin Murray-Boyles,,C,-0.63,,D<85 no S7-9 mins,470.0,OVR est
 Speed,2,2,Nikola Djurisic,,SG,-0.63,,D<85 no S7-9 mins,1340.0,OVR est
 Speed,2,2,Toby Okani,,SG,-0.63,,D<85 no S7-9 mins,1377.0,OVR est
-Speed,2,2,Josh Howard,,SG,-0.67,,no S7-9 mins,362.0,OVR est
 Speed,2,2,Larry Kenon,,SF,-0.67,2-way wing,D<85,261.0,230 to 291
-Speed,2,2,Iman Shumpert,2015-16 Cavaliers,SG,-0.73,,D<85 no S7-9 mins,713.0,OVR est
 Speed,2,2,Jaden Akins,,PG,-0.73,,D<85 no S7-9 mins,1398.0,OVR est
-Speed,2,2,Jamaal Wilkes,,SF,-0.74,2-way wing Trade value,no S7-9 mins,307.0,276 to 337
 Speed,2,2,Kendall Gill,,SG,-0.79,,D<85 no S7-9 mins,574.0,543 to 604
 Speed,2,2,DaQuan Jeffries,,SF,-0.82,,D<85 no S7-9 mins,1283.0,OVR est
 Speed,2,2,Mark Price,Cavaliers,PG,-0.88,Pure shooter Combo guard,D<85 <6'2,233.0,202 to 263
 Speed,2,2,Johnny Furphy,,SF,-0.91,,D<85 no S7-9 mins,976.0,OVR est
 Speed,2,2,Pacome Dadiet,,SF,-0.98,,D<85 no S7-9 mins,1271.0,OVR est
 Speed,2,2,Keith Bogans,,SG,-1.02,,D<85 no S7-9 mins,837.0,OVR est
+Speed,2,2,Kentavious Caldwell-Pope,,SF,-1.07,Glue,D<85 no S7-9 mins,493.0,462 to 523
 Speed,2,2,Larry Robinson,,SG,-1.07,,D<85 no S7-9 mins,1145.0,OVR est
 Speed,2,2,Lindsey Hunter,,PG,-1.09,,D<85 no S7-9 mins,1281.0,OVR est
 Speed,2,2,Otega Oweh,,SG,-1.09,,D<85 no S7-9 mins,1298.0,OVR est
@@ -1300,7 +1358,6 @@ Speed,2,2,Alvin Robertson,,PG,-1.27,,D<85 no S7-9 mins,546.0,OVR est
 Speed,2,2,Trentyn Flowers,,SF,-1.27,,D<85 no S7-9 mins,1275.0,OVR est
 Speed,2,2,Trey Alexander,,PG,-1.28,,D<85 no S7-9 mins,1346.0,OVR est
 Speed,2,2,Donald Sloan,,SG,-1.29,,D<85 no S7-9 mins,1013.0,OVR est
-Speed,2,2,Chet Walker,,SF,-1.34,,no S7-9 mins,269.0,OVR est
 Speed,2,2,Jayden Quaintance,,C,-1.34,,D<85 no S7-9 mins,1228.0,OVR est
 Speed,2,2,Daequan Cook,,SG,-1.35,,D<85 no S7-9 mins,936.0,OVR est
 Speed,2,2,Roger Mason,,SG,-1.35,,D<85 no S7-9 mins,1241.0,OVR est
@@ -1355,7 +1412,6 @@ Speed,2,2,Terry Porter,Trail Blazers,PG,-2.48,,D<85 no S7-9 mins,379.0,348 to 40
 Speed,2,2,Corey Maggette,,SF,-2.54,,D<85 no S7-9 mins,495.0,464 to 525
 Speed,2,2,Darrick Martin,,PG,-2.56,,D<85 <6'2 no S7-9 mins,1211.0,OVR est
 Speed,2,2,Larry Drew,,PG,-2.56,,D<85 <6'2 no S7-9 mins,1074.0,OVR est
-Speed,2,2,Kentavious Caldwell-Pope,,SF,-2.57,,D<85 no S7-9 mins,493.0,462 to 523
 Speed,2,2,C.J. McCollum,Trail Blazers,SG,-2.58,,D<85 no S7-9 mins,417.0,386 to 447
 Speed,2,2,Fred VanVleet,Raptors,PG,-2.61,,D<85 <6'2 no S7-9 mins,397.0,366 to 427
 Speed,2,2,Jerry Sichting,,PG,-2.62,,D<85 <6'2 no S7-9 mins,751.0,OVR est
@@ -1500,80 +1556,80 @@ Stop driver,1,1,Julius Erving,Nets,SF,10.36,Driver / fouls Elite peri D 2-way wi
 Stop driver,1,1,Jaylen Brown,,SF,8.47,Elite peri D 2-way wing Trade value,faded:Shooter/Fouls,78.0,64 to 88
 Stop driver,1,1,Draymond Green,2016-17 Warriors,PF,7.98,Elite peri D Elite int D 2-way wing Glue Stretch 4 Screener Trade value,S9 as alltime Warriors,139.0,125 to 149
 Stop driver,1,1,Josh Smith,,PF,7.34,Elite int D 2-way wing Glue Stretch 4 Rolling big Trade value,,133.0,119 to 143
+Stop driver,1,1,Toumani Camara,,PF,6.05,Elite peri D Elite int D 2-way wing Glue Stretch 4 Trade value,,236.0,222 to 246
+Stop driver,1,1,Ausar Thompson,,SF,5.56,Elite peri D Elite int D 2-way wing Glue Trade value,,212.0,198 to 222
+Stop driver,1,1,Larry Nance,Cavaliers,SF,5.39,Elite peri D 2-way wing Glue,S9 as alltime Suns,247.0,233 to 257
+Stop driver,1,1,OG Anunoby,,SF,5.12,Elite peri D Elite int D 2-way wing Glue Trade value,,111.0,97 to 121
+Stop driver,1,1,Bobby Jones,,SF,5.08,Elite peri D Elite int D 2-way wing Glue Trade value,,200.0,186 to 210
 Stop driver,1,1,Scottie Barnes,,PF,4.96,Elite int D 2-way wing Glue Trade value,faded:Passer,147.0,129 to 174
-Stop driver,1,1,Ausar Thompson,,SF,4.06,Elite peri D Elite int D 2-way wing Trade value,,212.0,198 to 222
-Stop driver,1,1,Larry Nance,Cavaliers,SF,3.89,Elite peri D 2-way wing,S9 as alltime Suns,247.0,233 to 257
-Stop driver,1,1,Bobby Jones,,SF,3.58,Elite peri D Elite int D 2-way wing Trade value,,200.0,186 to 210
+Stop driver,1,1,Amen Thompson,,SG,4.58,Elite peri D 2-way wing Glue Trade value,,178.0,164 to 188
 Stop driver,1,1,Elgin Baylor,Lakers,SF,3.57,Elite peri D Elite int D Trade value,faded:Driver/Glue,45.0,31 to 55
-Stop driver,1,1,Toumani Camara,,PF,3.3,Elite peri D Elite int D 2-way wing Stretch 4 Trade value,,236.0,222 to 246
-Stop driver,1,1,Amen Thompson,,SG,3.08,Elite peri D 2-way wing Trade value,,178.0,164 to 188
+Stop driver,1,1,Luguentz Dort,,SF,2.65,Elite peri D Glue,,287.0,273 to 297
 Stop driver,1,1,Bam Adebayo,,C,2.61,Elite int D 2-way wing Rolling big Trade value,,148.0,134 to 158
-Stop driver,1,1,OG Anunoby,,SF,2.12,Elite peri D Elite int D 2-way wing Trade value,,111.0,97 to 121
 Stop driver,1,1,Stephon Castle,,SG,1.56,Elite peri D 2-way wing Trade value,,213.0,195 to 240
 Stop driver,1,1,Jalen Williams,,SF,1.29,Elite peri D,S9 as alltime Thunder,87.0,73 to 97
-Stop driver,1,1,Luguentz Dort,,SF,1.15,Elite peri D,,287.0,273 to 297
+Stop driver,1,1,Herbert Jones,,SF,1.28,Elite peri D 2-way wing Glue,no S7-9 mins,350.0,319 to 380
 Stop driver,1,1,Jimmy Butler,Heat,SF,1.13,Elite peri D 2-way wing,,65.0,51 to 75
-Stop driver,1,1,Herbert Jones,,SF,-0.22,Elite peri D 2-way wing,no S7-9 mins,350.0,319 to 380
-Stop driver,1,1,Jamaal Wilkes,,SF,-0.74,2-way wing Trade value,no S7-9 mins,307.0,276 to 337
+Stop driver,1,1,Jamaal Wilkes,,SF,0.76,2-way wing Glue Trade value,no S7-9 mins,307.0,276 to 337
 Stop driver,1,1,Dillon Brooks,,SF,-1.29,Elite peri D,no S7-9 mins,306.0,292 to 316
 Stop driver,2,2,Magic Johnson,Lakers,PG,19.12,Driver / fouls 2-way wing Glue Combo guard Trade value,,11.0,1 to 21
 Stop driver,2,2,Paul George,Pacers,SF,14.72,Elite peri D 2-way wing,faded:Driver/Glue/Passer,27.0,13 to 37
 Stop driver,2,2,Jason Kidd,Nets,PG,10.89,Elite peri D Glue Combo guard Trade value,faded:Driver/Fouls/Scoring PG,49.0,35 to 59
 Stop driver,2,2,Larry Bird,Celtics,SF,9.73,2-way wing Glue Trade value,faded:Scorer/Shooter/Driver,22.0,8 to 32
+Stop driver,2,2,Ron Artest,,SF,6.91,Pure shooter Elite peri D Glue Trade value,,98.0,84 to 108
+Stop driver,2,2,Michael Cooper,Lakers,SG,6.42,Elite peri D Glue Trade value,,162.0,148 to 172
+Stop driver,2,2,Don Buse,,PG,6.01,Elite peri D Glue Combo guard Trade value,faded:Driver/Fouls/Passer,214.0,200 to 224
 Stop driver,2,2,George Gervin,Spurs,SF,5.78,Trade value,faded:Driver/Fouls/Glue,99.0,85 to 109
-Stop driver,2,2,Ron Artest,,SF,5.41,Pure shooter Elite peri D Glue Trade value,,98.0,84 to 108
+Stop driver,2,2,James Worthy,Lakers,SF,5.35,Elite int D 2-way wing Glue Screener Trade value,faded:Fouls,89.0,75 to 99
 Stop driver,2,2,Sam Jones,,SG,5.35,,no S7-9 mins,208.0,OVR est
+Stop driver,2,2,Gerald Wallace,,SF,4.92,Elite peri D 2-way wing Glue Trade value,,130.0,116 to 140
+Stop driver,2,2,Jaden McDaniels,,SF,4.89,Elite peri D Elite int D 2-way wing Glue Trade value,,151.0,137 to 161
 Stop driver,2,2,Dennis Johnson,Suns,PG,4.63,Elite peri D Combo guard Trade value,faded:Driver/Fouls/Glue,88.0,74 to 98
-Stop driver,2,2,James Worthy,Lakers,SF,4.41,Elite int D 2-way wing Screener Trade value,faded:Fouls/Glue,89.0,75 to 99
-Stop driver,2,2,Don Buse,,PG,3.42,Elite peri D Combo guard Trade value,faded:Driver/Fouls/Glue,214.0,200 to 224
-Stop driver,2,2,Michael Cooper,Lakers,SG,3.42,Elite peri D Trade value,,162.0,148 to 172
-Stop driver,2,2,Norm Van Lier,,PG,2.77,Elite peri D Trade value,no S7-9 mins,304.0,OVR est
+Stop driver,2,2,Norm Van Lier,,PG,4.27,Elite peri D Glue Trade value,no S7-9 mins,304.0,OVR est
+Stop driver,2,2,Dan Roundfield,,PF,3.53,Elite int D 2-way wing Glue Screener Trade value,no S7-9 mins,299.0,OVR est
+Stop driver,2,2,Brandon Rush,,SG,3.14,Glue Trade value,no S7-9 mins,1244.0,OVR est
+Stop driver,2,2,Luol Deng,,SF,2.99,Glue Trade value,,225.0,211 to 235
+Stop driver,2,2,Dan Majerle,,SG,2.6,Elite peri D Glue,,150.0,136 to 160
+Stop driver,2,2,Tari Eason,,PF,2.42,2-way wing Glue,no S7-9 mins,320.0,289 to 350
 Stop driver,2,2,Cason Wallace,,SG,2.14,Elite peri D Trade value,,259.0,245 to 269
-Stop driver,2,2,Dan Roundfield,,PF,2.03,Elite int D 2-way wing Screener Trade value,no S7-9 mins,299.0,OVR est
-Stop driver,2,2,Gerald Wallace,,SF,1.92,Elite peri D 2-way wing Trade value,,130.0,116 to 140
-Stop driver,2,2,Jaden McDaniels,,SF,1.89,Elite peri D Elite int D 2-way wing Trade value,,151.0,137 to 161
-Stop driver,2,2,Dan Majerle,,SG,1.1,Elite peri D,,150.0,136 to 160
-Stop driver,2,2,Tari Eason,,PF,0.92,2-way wing,no S7-9 mins,320.0,289 to 350
+Stop driver,2,2,Shane Battier,Grizzlies,SF,2.14,Elite peri D Glue Trade value,,172.0,158 to 182
+Stop driver,2,2,Josh Hart,,PF,1.76,Glue,no S7-9 mins,384.0,353 to 414
+Stop driver,2,2,Jack Marin,,SF,1.41,2-way wing Glue,,253.0,239 to 263
+Stop driver,2,2,Khris Middleton,Bucks,SF,1.15,Glue,faded:Shooter,164.0,150 to 174
+Stop driver,2,2,Josh Howard,,SG,0.83,Glue,no S7-9 mins,362.0,OVR est
 Stop driver,2,2,Anthony Mason,Hornets,C,0.76,Elite int D 2-way wing Screener Trade value,no S7-9 mins,298.0,OVR est
-Stop driver,2,2,Shane Battier,Grizzlies,SF,0.64,Elite peri D Trade value,,172.0,158 to 182
 Stop driver,2,2,Larry Costello,,PG,0.54,Elite peri D Trade value,<6'2 no S7-9 mins,303.0,OVR est
 Stop driver,2,2,Maurice Cheeks,,PG,0.48,Elite peri D Trade value,<6'2 no S7-9 mins,266.0,235 to 296
 Stop driver,2,2,Marcus Smart,,SG,0.28,Trade value,no S7-9 mins,484.0,453 to 514
-Stop driver,2,2,Josh Hart,,PF,0.26,,no S7-9 mins,384.0,353 to 414
-Stop driver,2,2,Brandon Rush,,SG,0.14,Trade value,no S7-9 mins,1244.0,OVR est
-Stop driver,2,2,Luol Deng,,SF,-0.01,Trade value,,225.0,211 to 235
+Stop driver,2,2,Chet Walker,,SF,0.16,Glue,no S7-9 mins,269.0,OVR est
 Stop driver,2,2,Mookie Blaylock,,PG,-0.02,Elite peri D Trade value,<6'2 no S7-9 mins,300.0,OVR est
 Stop driver,2,2,Louie Dampier,,PG,-0.05,,<6'2 no S7-9 mins,365.0,334 to 395
-Stop driver,2,2,Jack Marin,,SF,-0.09,2-way wing,,253.0,239 to 263
-Stop driver,2,2,Khris Middleton,Bucks,SF,-0.18,,faded:Shooter,164.0,150 to 174
-Stop driver,2,2,Josh Howard,,SG,-0.67,,no S7-9 mins,362.0,OVR est
 Stop driver,2,2,Gary Payton II,,SF,-1.24,,no S7-9 mins,421.0,390 to 451
-Stop driver,2,2,Chet Walker,,SF,-1.34,,no S7-9 mins,269.0,OVR est
 Stop in/out,1,1,Magic Johnson,Lakers,PG,19.12,Driver / fouls 2-way wing Glue Combo guard Trade value,,11.0,1 to 21
 Stop in/out,1,1,Giannis Antetokounmpo,Bucks,SF,19.1,Elite peri D Elite int D 2-way wing Glue Rolling big Trade value,S9 as current,1.0,1 to 11
 Stop in/out,1,1,Larry Bird,Celtics,SF,9.73,2-way wing Glue Trade value,faded:Scorer/Shooter/Driver,22.0,8 to 32
 Stop in/out,1,1,Draymond Green,2016-17 Warriors,PF,7.98,Elite peri D Elite int D 2-way wing Glue Stretch 4 Screener Trade value,S9 as alltime Warriors,139.0,125 to 149
 Stop in/out,1,1,Josh Smith,,PF,7.34,Elite int D 2-way wing Glue Stretch 4 Rolling big Trade value,,133.0,119 to 143
+Stop in/out,1,1,Toumani Camara,,PF,6.05,Elite peri D Elite int D 2-way wing Glue Stretch 4 Trade value,,236.0,222 to 246
+Stop in/out,1,1,Ausar Thompson,,SF,5.56,Elite peri D Elite int D 2-way wing Glue Trade value,,212.0,198 to 222
+Stop in/out,1,1,James Worthy,Lakers,SF,5.35,Elite int D 2-way wing Glue Screener Trade value,faded:Fouls,89.0,75 to 99
+Stop in/out,1,1,OG Anunoby,,SF,5.12,Elite peri D Elite int D 2-way wing Glue Trade value,,111.0,97 to 121
+Stop in/out,1,1,Bobby Jones,,SF,5.08,Elite peri D Elite int D 2-way wing Glue Trade value,,200.0,186 to 210
 Stop in/out,1,1,Scottie Barnes,,PF,4.96,Elite int D 2-way wing Glue Trade value,faded:Passer,147.0,129 to 174
-Stop in/out,1,1,James Worthy,Lakers,SF,4.41,Elite int D 2-way wing Screener Trade value,faded:Fouls/Glue,89.0,75 to 99
-Stop in/out,1,1,Ausar Thompson,,SF,4.06,Elite peri D Elite int D 2-way wing Trade value,,212.0,198 to 222
-Stop in/out,1,1,Bobby Jones,,SF,3.58,Elite peri D Elite int D 2-way wing Trade value,,200.0,186 to 210
-Stop in/out,1,1,Toumani Camara,,PF,3.3,Elite peri D Elite int D 2-way wing Stretch 4 Trade value,,236.0,222 to 246
+Stop in/out,1,1,Gerald Wallace,,SF,4.92,Elite peri D 2-way wing Glue Trade value,,130.0,116 to 140
+Stop in/out,1,1,Jaden McDaniels,,SF,4.89,Elite peri D Elite int D 2-way wing Glue Trade value,,151.0,137 to 161
+Stop in/out,1,1,Dan Roundfield,,PF,3.53,Elite int D 2-way wing Glue Screener Trade value,no S7-9 mins,299.0,OVR est
 Stop in/out,1,1,Bam Adebayo,,C,2.61,Elite int D 2-way wing Rolling big Trade value,,148.0,134 to 158
-Stop in/out,1,1,OG Anunoby,,SF,2.12,Elite peri D Elite int D 2-way wing Trade value,,111.0,97 to 121
-Stop in/out,1,1,Dan Roundfield,,PF,2.03,Elite int D 2-way wing Screener Trade value,no S7-9 mins,299.0,OVR est
-Stop in/out,1,1,Gerald Wallace,,SF,1.92,Elite peri D 2-way wing Trade value,,130.0,116 to 140
-Stop in/out,1,1,Jaden McDaniels,,SF,1.89,Elite peri D Elite int D 2-way wing Trade value,,151.0,137 to 161
+Stop in/out,1,1,Herbert Jones,,SF,1.28,Elite peri D 2-way wing Glue,no S7-9 mins,350.0,319 to 380
 Stop in/out,1,1,Anthony Mason,Hornets,C,0.76,Elite int D 2-way wing Screener Trade value,no S7-9 mins,298.0,OVR est
-Stop in/out,1,1,Herbert Jones,,SF,-0.22,Elite peri D 2-way wing,no S7-9 mins,350.0,319 to 380
 Stop in/out,2,2,Kevin Durant,2016-17 Warriors,SF,24.72,Takeover Pure shooter Driver / fouls 2-way wing Glue Trade value,D<85 S9 as alltime Thunder,9.0,1 to 19
 Stop in/out,2,2,Scottie Pippen,Bulls,SF,14.16,Elite peri D 2-way wing Glue Trade value,faded:Fouls,31.0,17 to 41
 Stop in/out,2,2,Jaylen Brown,,SF,8.47,Elite peri D 2-way wing Trade value,faded:Shooter/Fouls,78.0,64 to 88
 Stop in/out,2,2,Evan Mobley,Cavaliers,PF,7.6,Elite int D 2-way wing Stretch 4 Rolling big Trade value,,118.0,104 to 128
-Stop in/out,2,2,Larry Nance,Cavaliers,SF,3.89,Elite peri D 2-way wing,S9 as alltime Suns,247.0,233 to 257
+Stop in/out,2,2,Larry Nance,Cavaliers,SF,5.39,Elite peri D 2-way wing Glue,S9 as alltime Suns,247.0,233 to 257
 Stop in/out,2,2,Rick Barry,,SF,2.95,Driver / fouls 2-way wing Glue Trade value,D<85 faded:Passer,66.0,52 to 76
+Stop in/out,2,2,Shawn Marion,Suns,SF,1.81,2-way wing Glue,D<85 S9 as classic 2002-03 Suns,117.0,103 to 127
 Stop in/out,2,2,Stephon Castle,,SG,1.56,Elite peri D 2-way wing Trade value,,213.0,195 to 240
-Stop in/out,2,2,Shawn Marion,Suns,SF,0.31,2-way wing,D<85 S9 as classic 2002-03 Suns,117.0,103 to 127
 Stop in/out,2,2,Larry Kenon,,SF,-0.67,2-way wing,D<85,261.0,230 to 291
 Stop in/out,2,2,Rodney McCray,,SF,-2.14,,D<85 no S7-9 mins,772.0,OVR est
 Stop post,1,1,Giannis Antetokounmpo,Bucks,SF,19.1,Elite peri D Elite int D 2-way wing Glue Rolling big Trade value,S9 as current,1.0,1 to 11
@@ -1610,13 +1666,13 @@ Stop post,1,1,Karl Malone,Jazz,PF,5.08,Elite int D Glue Rolling big Screener Tra
 Stop post,1,1,Dolph Schayes,,PF,4.46,Elite int D Glue Stretch 4 Rolling big Screener Trade value,faded:Passer,51.0,37 to 61
 Stop post,1,1,Kevin McHale,Celtics,PF,3.91,Elite int D Rolling big Screener Trade value,,158.0,144 to 168
 Stop post,1,1,Dave Cowens,,C,3.59,Elite int D Rolling big Screener Trade value,,136.0,122 to 146
+Stop post,1,1,Dan Roundfield,,PF,3.53,Elite int D 2-way wing Glue Screener Trade value,no S7-9 mins,299.0,OVR est
 Stop post,1,1,Dennis Rodman,Bulls,PF,3.09,Elite int D Rolling big Screener Trade value,,173.0,159 to 183
 Stop post,1,1,P.J. Brown,1996-97 Heat,C,3.0,Elite int D Rolling big Screener Trade value,,291.0,260 to 321
 Stop post,1,1,Joakim Noah,Bulls,C,2.96,Elite int D Rolling big Screener Trade value,,180.0,166 to 190
 Stop post,1,1,Maurice Lucas,,PF,2.69,Elite int D Rolling big Screener Trade value,,211.0,197 to 221
 Stop post,1,1,Bam Adebayo,,C,2.61,Elite int D 2-way wing Rolling big Trade value,,148.0,134 to 158
 Stop post,1,1,Marc Gasol,Grizzlies,C,2.51,Elite int D Rolling big Screener Trade value,,101.0,87 to 111
-Stop post,1,1,Dan Roundfield,,PF,2.03,Elite int D 2-way wing Screener Trade value,no S7-9 mins,299.0,OVR est
 Stop post,1,1,Al Horford,Hawks,C,1.75,Elite int D Rolling big Trade value,,207.0,193 to 217
 Stop post,1,1,Anthony Mason,Hornets,C,0.76,Elite int D 2-way wing Screener Trade value,no S7-9 mins,298.0,OVR est
 Stop post,1,1,Paul Millsap,,PF,-0.88,Elite int D Screener Trade value,no S7-9 mins,242.0,OVR est
@@ -1630,13 +1686,13 @@ Stop post,2,2,Josh Smith,,PF,7.34,Elite int D 2-way wing Glue Stretch 4 Rolling 
 Stop post,2,2,Robert Parish,Celtics,C,7.11,Elite int D Rolling big Screener Trade value,,127.0,113 to 137
 Stop post,2,2,Mel Daniels,,C,6.56,Elite int D Rolling big Screener Trade value,,124.0,106 to 151
 Stop post,2,2,Chet Holmgren,,PF,6.11,Elite int D Stretch 4 Trade value,,115.0,101 to 125
-Stop post,2,2,James Worthy,Lakers,SF,4.41,Elite int D 2-way wing Screener Trade value,faded:Fouls/Glue,89.0,75 to 99
+Stop post,2,2,Toumani Camara,,PF,6.05,Elite peri D Elite int D 2-way wing Glue Stretch 4 Trade value,,236.0,222 to 246
+Stop post,2,2,Ausar Thompson,,SF,5.56,Elite peri D Elite int D 2-way wing Glue Trade value,,212.0,198 to 222
+Stop post,2,2,James Worthy,Lakers,SF,5.35,Elite int D 2-way wing Glue Screener Trade value,faded:Fouls,89.0,75 to 99
+Stop post,2,2,OG Anunoby,,SF,5.12,Elite peri D Elite int D 2-way wing Glue Trade value,,111.0,97 to 121
+Stop post,2,2,Bobby Jones,,SF,5.08,Elite peri D Elite int D 2-way wing Glue Trade value,,200.0,186 to 210
 Stop post,2,2,Dave DeBusschere,1971-72 Knicks,PF,4.35,Elite int D 2-way wing Stretch 4 Rolling big Trade value,S9 as alltime Knicks,143.0,129 to 153
-Stop post,2,2,Ausar Thompson,,SF,4.06,Elite peri D Elite int D 2-way wing Trade value,,212.0,198 to 222
 Stop post,2,2,Jarrett Allen,,C,3.98,Elite int D Rolling big,,248.0,230 to 275
-Stop post,2,2,Bobby Jones,,SF,3.58,Elite peri D Elite int D 2-way wing Trade value,,200.0,186 to 210
-Stop post,2,2,Toumani Camara,,PF,3.3,Elite peri D Elite int D 2-way wing Stretch 4 Trade value,,236.0,222 to 246
-Stop post,2,2,OG Anunoby,,SF,2.12,Elite peri D Elite int D 2-way wing Trade value,,111.0,97 to 121
 Stop post,2,2,Isaiah Stewart,,C,0.01,Elite int D 2-way wing Screener,no S7-9 mins,448.0,417 to 478
 Stop post,2,2,Ivica Zubac,,C,-0.1,Elite int D Screener Trade value,no S7-9 mins,273.0,242 to 303
 Stop post,2,2,Jerry Lucas,Kings,PF,-0.37,Elite int D Rolling big Screener Trade value,faded:Stretch 4/5,123.0,109 to 133
@@ -1655,37 +1711,37 @@ Stop shooter,1,1,Scottie Pippen,Bulls,SF,14.16,Elite peri D 2-way wing Glue Trad
 Stop shooter,1,1,John Havlicek,,SF,12.58,Pure shooter Elite peri D Glue Trade value,,16.0,2 to 26
 Stop shooter,1,1,Jason Kidd,Nets,PG,10.89,Elite peri D Glue Combo guard Trade value,faded:Driver/Fouls/Scoring PG,49.0,35 to 59
 Stop shooter,1,1,Klay Thompson,Warriors,SG,8.99,Pure shooter Elite peri D Trade value,faded:Scorer,35.0,21 to 45
+Stop shooter,1,1,Walt Frazier,Knicks,PG,8.72,Driver / fouls Elite peri D Glue Combo guard Trade value,,36.0,22 to 46
 Stop shooter,1,1,Draymond Green,2016-17 Warriors,PF,7.98,Elite peri D Elite int D 2-way wing Glue Stretch 4 Screener Trade value,S9 as alltime Warriors,139.0,125 to 149
-Stop shooter,1,1,Walt Frazier,Knicks,PG,7.61,Driver / fouls Elite peri D Combo guard Trade value,faded:Glue,36.0,22 to 46
+Stop shooter,1,1,Ron Artest,,SF,6.91,Pure shooter Elite peri D Glue Trade value,,98.0,84 to 108
+Stop shooter,1,1,Michael Cooper,Lakers,SG,6.42,Elite peri D Glue Trade value,,162.0,148 to 172
+Stop shooter,1,1,Derrick White,,PG,6.29,Elite peri D Glue Scoring PG Combo guard Trade value,faded:Fouls,267.0,236 to 297
+Stop shooter,1,1,Ron Harper,,PG,5.64,Elite peri D Glue Combo guard Trade value,faded:Passer,202.0,188 to 212
 Stop shooter,1,1,Joe Dumars,Pistons,SG,5.56,Elite peri D Scoring PG Combo guard Trade value,faded:Shooter/Driver/Fouls,59.0,45 to 69
-Stop shooter,1,1,Ron Artest,,SF,5.41,Pure shooter Elite peri D Glue Trade value,,98.0,84 to 108
+Stop shooter,1,1,Larry Nance,Cavaliers,SF,5.39,Elite peri D 2-way wing Glue,S9 as alltime Suns,247.0,233 to 257
 Stop shooter,1,1,Gary Payton,Thunder,PG,5.17,Elite peri D Combo guard Trade value,faded:Scoring PG/Glue,53.0,39 to 63
-Stop shooter,1,1,Ron Harper,,PG,4.7,Elite peri D Combo guard Trade value,faded:Glue/Passer,202.0,188 to 212
+Stop shooter,1,1,Bobby Jones,,SF,5.08,Elite peri D Elite int D 2-way wing Glue Trade value,,200.0,186 to 210
+Stop shooter,1,1,Bruce Bowen,Spurs,SF,5.04,Elite peri D Glue Trade value,,114.0,100 to 124
+Stop shooter,1,1,Joe Caldwell,,SG,4.88,Elite peri D Glue Trade value,,262.0,231 to 292
+Stop shooter,1,1,Tony Allen,,SG,4.73,Elite peri D Glue Trade value,faded:Combo G,251.0,237 to 261
 Stop shooter,1,1,Dennis Johnson,Suns,PG,4.63,Elite peri D Combo guard Trade value,faded:Driver/Fouls/Glue,88.0,74 to 98
-Stop shooter,1,1,Derrick White,,PG,4.61,Elite peri D Glue Scoring PG Combo guard Trade value,faded:Fouls,267.0,236 to 297
+Stop shooter,1,1,Amen Thompson,,SG,4.58,Elite peri D 2-way wing Glue Trade value,,178.0,164 to 188
 Stop shooter,1,1,Doug Christie,2001-02 Kings,SG,4.5,Pure shooter Elite peri D Glue Trade value,S9 as alltime Raptors,190.0,172 to 217
+Stop shooter,1,1,Danny Green,2013-14 Spurs,SG,4.36,Elite peri D Glue Trade value,no S7-9 mins,288.0,274 to 298
+Stop shooter,1,1,Norm Van Lier,,PG,4.27,Elite peri D Glue Trade value,no S7-9 mins,304.0,OVR est
 Stop shooter,1,1,Sidney Moncrief,Bucks,SG,4.23,Elite peri D Combo guard Trade value,faded:Driver/Fouls/Passer,103.0,89 to 113
-Stop shooter,1,1,Larry Nance,Cavaliers,SF,3.89,Elite peri D 2-way wing,S9 as alltime Suns,247.0,233 to 257
-Stop shooter,1,1,Bobby Jones,,SF,3.58,Elite peri D Elite int D 2-way wing Trade value,,200.0,186 to 210
+Stop shooter,1,1,Jerry Sloan,,SG,4.09,Elite peri D Glue Trade value,faded:Fouls,144.0,130 to 154
+Stop shooter,1,1,Jrue Holiday,Pelicans,SG,4.04,Elite peri D Glue Trade value,no S7-9 mins,196.0,182 to 206
 Stop shooter,1,1,John Starks,,SG,3.51,Elite peri D Combo guard Trade value,,171.0,153 to 198
-Stop shooter,1,1,Michael Cooper,Lakers,SG,3.42,Elite peri D Trade value,,162.0,148 to 172
 Stop shooter,1,1,John Stockton,Jazz,PG,3.38,Elite peri D Combo guard Trade value,<6'2 faded:Scoring PG/Passer,71.0,57 to 81
-Stop shooter,1,1,Tony Allen,,SG,3.28,Elite peri D Trade value,faded:Combo G,251.0,237 to 261
-Stop shooter,1,1,Amen Thompson,,SG,3.08,Elite peri D 2-way wing Trade value,,178.0,164 to 188
-Stop shooter,1,1,Norm Van Lier,,PG,2.77,Elite peri D Trade value,no S7-9 mins,304.0,OVR est
-Stop shooter,1,1,Jerry Sloan,,SG,2.64,Elite peri D Trade value,faded:Fouls,144.0,130 to 154
-Stop shooter,1,1,Derek Harper,Mavericks,PG,2.35,Elite peri D Combo guard,faded:Glue/Passer,182.0,168 to 192
+Stop shooter,1,1,Paul Pressey,1984-85 Bucks,SG,3.35,Elite peri D Glue Trade value,,329.0,298 to 359
+Stop shooter,1,1,Derek Harper,Mavericks,PG,3.33,Elite peri D Glue Combo guard,faded:Passer,182.0,168 to 192
+Stop shooter,1,1,Dyson Daniels,,SF,3.23,Elite peri D Glue Trade value,no S7-9 mins,282.0,268 to 292
+Stop shooter,1,1,Luguentz Dort,,SF,2.65,Elite peri D Glue,,287.0,273 to 297
+Stop shooter,1,1,Nate McMillan,,PG,2.4,Elite peri D Glue Trade value,no S7-9 mins,576.0,OVR est
 Stop shooter,1,1,Cason Wallace,,SG,2.14,Elite peri D Trade value,,259.0,245 to 269
-Stop shooter,1,1,Bruce Bowen,Spurs,SF,2.04,Elite peri D Trade value,,114.0,100 to 124
-Stop shooter,1,1,Joe Caldwell,,SG,1.88,Elite peri D Trade value,,262.0,231 to 292
-Stop shooter,1,1,Paul Pressey,1984-85 Bucks,SG,1.85,Elite peri D Trade value,,329.0,298 to 359
-Stop shooter,1,1,Dyson Daniels,,SF,1.73,Elite peri D Trade value,no S7-9 mins,282.0,268 to 292
-Stop shooter,1,1,Danny Green,2013-14 Spurs,SG,1.36,Elite peri D Trade value,no S7-9 mins,288.0,274 to 298
 Stop shooter,1,1,Jalen Williams,,SF,1.29,Elite peri D,S9 as alltime Thunder,87.0,73 to 97
 Stop shooter,1,1,Rajon Rondo,Celtics,PG,1.21,Elite peri D Combo guard Trade value,<6'2 faded:Passer,168.0,154 to 178
-Stop shooter,1,1,Luguentz Dort,,SF,1.15,Elite peri D,,287.0,273 to 297
-Stop shooter,1,1,Jrue Holiday,Pelicans,SG,1.04,Elite peri D Trade value,no S7-9 mins,196.0,182 to 206
-Stop shooter,1,1,Nate McMillan,,PG,0.9,Elite peri D Trade value,no S7-9 mins,576.0,OVR est
 Stop shooter,1,1,Larry Costello,,PG,0.54,Elite peri D Trade value,<6'2 no S7-9 mins,303.0,OVR est
 Stop shooter,1,1,Maurice Cheeks,,PG,0.48,Elite peri D Trade value,<6'2 no S7-9 mins,266.0,235 to 296
 Stop shooter,1,1,Eric Snow,,PG,-0.14,Elite peri D,no S7-9 mins,457.0,OVR est
@@ -1694,29 +1750,29 @@ Stop shooter,2,2,Anthony Edwards,,SG,16.37,Takeover Trade value,faded:Shooter,18
 Stop shooter,2,2,Larry Bird,Celtics,SF,9.73,2-way wing Glue Trade value,faded:Scorer/Shooter/Driver,22.0,8 to 32
 Stop shooter,2,2,Baron Davis,Pelicans,PG,7.51,Scoring PG Combo guard,faded:Driver/Fouls,61.0,47 to 71
 Stop shooter,2,2,Grant Hill,Pistons,SF,7.43,Elite peri D,faded:Scorer/Driver/Glue,41.0,27 to 51
+Stop shooter,2,2,Don Buse,,PG,6.01,Elite peri D Glue Combo guard Trade value,faded:Driver/Fouls/Passer,214.0,200 to 224
+Stop shooter,2,2,OG Anunoby,,SF,5.12,Elite peri D Elite int D 2-way wing Glue Trade value,,111.0,97 to 121
+Stop shooter,2,2,Gerald Wallace,,SF,4.92,Elite peri D 2-way wing Glue Trade value,,130.0,116 to 140
+Stop shooter,2,2,Jaden McDaniels,,SF,4.89,Elite peri D Elite int D 2-way wing Glue Trade value,,151.0,137 to 161
 Stop shooter,2,2,Kyle Lowry,Raptors,PG,4.61,Pure shooter Scoring PG Combo guard Trade value,<6'2,234.0,216 to 261
-Stop shooter,2,2,Don Buse,,PG,3.42,Elite peri D Combo guard Trade value,faded:Driver/Fouls/Glue,214.0,200 to 224
+Stop shooter,2,2,Alex Caruso,,SF,3.72,Elite peri D Glue Trade value,,270.0,239 to 300
+Stop shooter,2,2,Jalen Suggs,,PG,3.09,Elite peri D Glue Combo guard,,290.0,259 to 320
 Stop shooter,2,2,Mikal Bridges,,SG,3.05,Elite peri D Glue Trade value,,250.0,232 to 277
-Stop shooter,2,2,OG Anunoby,,SF,2.12,Elite peri D Elite int D 2-way wing Trade value,,111.0,97 to 121
-Stop shooter,2,2,Gerald Wallace,,SF,1.92,Elite peri D 2-way wing Trade value,,130.0,116 to 140
-Stop shooter,2,2,Jalen Suggs,,PG,1.92,Elite peri D Combo guard,,290.0,259 to 320
-Stop shooter,2,2,Jaden McDaniels,,SF,1.89,Elite peri D Elite int D 2-way wing Trade value,,151.0,137 to 161
+Stop shooter,2,2,Tari Eason,,PF,2.42,2-way wing Glue,no S7-9 mins,320.0,289 to 350
+Stop shooter,2,2,Matisse Thybulle,,SG,1.92,Glue,no S7-9 mins,628.0,OVR est
+Stop shooter,2,2,Lonzo Ball,,PG,1.74,Glue,no S7-9 mins,333.0,315 to 360
 Stop shooter,2,2,Stephon Castle,,SG,1.56,Elite peri D 2-way wing Trade value,,213.0,195 to 240
+Stop shooter,2,2,Jack Marin,,SF,1.41,2-way wing Glue,,253.0,239 to 263
+Stop shooter,2,2,Herbert Jones,,SF,1.28,Elite peri D 2-way wing Glue,no S7-9 mins,350.0,319 to 380
 Stop shooter,2,2,Jimmy Butler,Heat,SF,1.13,Elite peri D 2-way wing,,65.0,51 to 75
 Stop shooter,2,2,Paul Arizin,,SF,1.05,Elite peri D Trade value,faded:Shooter/Fouls/Passer,64.0,50 to 74
-Stop shooter,2,2,Tari Eason,,PF,0.92,2-way wing,no S7-9 mins,320.0,289 to 350
-Stop shooter,2,2,Alex Caruso,,SF,0.72,Elite peri D Trade value,,270.0,239 to 300
+Stop shooter,2,2,Andrew Nembhard,,SG,0.78,Glue,no S7-9 mins,440.0,409 to 470
 Stop shooter,2,2,Hal Greer,,SG,0.44,Elite peri D,no S7-9 mins,260.0,242 to 287
-Stop shooter,2,2,Matisse Thybulle,,SG,0.42,,no S7-9 mins,628.0,OVR est
 Stop shooter,2,2,Isiah Thomas,Pistons,PG,0.41,Combo guard Trade value,<6'2 faded:Driver/Fouls,169.0,155 to 179
 Stop shooter,2,2,Marcus Smart,,SG,0.28,Trade value,no S7-9 mins,484.0,453 to 514
-Stop shooter,2,2,Lonzo Ball,,PG,0.24,,no S7-9 mins,333.0,315 to 360
-Stop shooter,2,2,Jack Marin,,SF,-0.09,2-way wing,,253.0,239 to 263
-Stop shooter,2,2,Herbert Jones,,SF,-0.22,Elite peri D 2-way wing,no S7-9 mins,350.0,319 to 380
+Stop shooter,2,2,Chet Walker,,SF,0.16,Glue,no S7-9 mins,269.0,OVR est
 Stop shooter,2,2,Bill Sharman,,SG,-0.32,,<6'2 faded:Driver/Fouls,104.0,90 to 114
-Stop shooter,2,2,Andrew Nembhard,,SG,-0.72,,no S7-9 mins,440.0,409 to 470
 Stop shooter,2,2,Dillon Brooks,,SF,-1.29,Elite peri D,no S7-9 mins,306.0,292 to 316
-Stop shooter,2,2,Chet Walker,,SF,-1.34,,no S7-9 mins,269.0,OVR est
 Stretch 4/5,1,1 S8,Victor Wembanyama,,C,19.96,Elite int D 2-way wing Stretch 4 Rolling big Trade value,,2.0,1 to 12
 Stretch 4/5,1,1 S9,Jayson Tatum,Celtics,SF,15.66,Takeover Pure shooter Driver / fouls Elite peri D 2-way wing Glue Stretch 4 Trade value,S9 as current,12.0,1 to 22
 Stretch 4/5,1,1 S7,Draymond Green,2016-17 Warriors,PF,7.98,Elite peri D Elite int D 2-way wing Glue Stretch 4 Screener Trade value,S9 as alltime Warriors,139.0,125 to 149
@@ -1727,16 +1783,16 @@ Stretch 4/5,1,1 S9,Chet Holmgren,,PF,6.11,Elite int D Stretch 4 Trade value,,115
 Stretch 4/5,1,1 S9,Dirk Nowitzki,Mavericks,PF,6.09,Pure shooter Glue Stretch 4 Screener Trade value,faded:Driver/Fouls,28.0,14 to 38
 Stretch 4/5,1,1 S9,Dolph Schayes,,PF,4.46,Elite int D Glue Stretch 4 Rolling big Screener Trade value,faded:Passer,51.0,37 to 61
 Stretch 4/5,1,1 S9,Kristaps Porzingis,,C,2.82,Stretch 4,D<85,185.0,167 to 212
+Stretch 4/5,1,1 S8,Aaron Gordon,,PF,2.31,2-way wing Glue Stretch 4,D<85,191.0,177 to 201
 Stretch 4/5,1,1 S9,Karl-Anthony Towns,,C,1.29,Stretch 4,D<85 faded:Roller,73.0,59 to 83
-Stretch 4/5,1,1 S8,Aaron Gordon,,PF,1.25,2-way wing Stretch 4,D<85,191.0,177 to 201
 Stretch 4/5,1,1 S9,Pascal Siakam,Pacers,PF,1.18,2-way wing Stretch 4,faded:Passer,113.0,99 to 123
 Stretch 4/5,1,1 S9,Kevin Love,Timberwolves,PF,-0.46,Glue Stretch 4 Rolling big,,131.0,117 to 141
 Stretch 4/5,1,1 S8,Rashard Lewis,,PF,-0.49,Pure shooter Stretch 4,D<85,179.0,165 to 189
 Stretch 4/5,1,1 S7,Andrea Bargnani,,C,-0.85,Stretch 4,D<85,220.0,202 to 247
 Stretch 4/5,2,2 S9,Evan Mobley,Cavaliers,PF,7.6,Elite int D 2-way wing Stretch 4 Rolling big Trade value,,118.0,104 to 128
 Stretch 4/5,2,2 S9,Josh Smith,,PF,7.34,Elite int D 2-way wing Glue Stretch 4 Rolling big Trade value,,133.0,119 to 143
+Stretch 4/5,2,2 S9,Toumani Camara,,PF,6.05,Elite peri D Elite int D 2-way wing Glue Stretch 4 Trade value,,236.0,222 to 246
 Stretch 4/5,2,2 S9,Dave DeBusschere,1971-72 Knicks,PF,4.35,Elite int D 2-way wing Stretch 4 Rolling big Trade value,S9 as alltime Knicks,143.0,129 to 153
-Stretch 4/5,2,2 S9,Toumani Camara,,PF,3.3,Elite peri D Elite int D 2-way wing Stretch 4 Trade value,,236.0,222 to 246
 Stretch 4/5,2,2 S7f,Andrei Kirilenko,,PF,2.45,,D<85 faded:Glue/Stretch 4/5/Roller,109.0,95 to 119
 Stretch 4/5,2,2 S8f,Jerry Lucas,Kings,PF,-0.37,Elite int D Rolling big Screener Trade value,faded:Stretch 4/5,123.0,109 to 133
 Takeover,1,1 S9,LeBron James,Heat,SF,31.92,Takeover Pure shooter Driver / fouls Elite peri D 2-way wing Glue Screener Trade value,faded:Fouls,3.0,1 to 13
@@ -1784,27 +1840,28 @@ Trade value,1,1,DeAndre Jordan,Clippers,C,9.16,Elite int D Rolling big Screener 
 Trade value,1,1,George Mikan,,C,9.01,Elite int D Rolling big Screener Trade value,,132.0,118 to 142
 Trade value,1,1,Alonzo Mourning,Heat,C,8.88,Elite int D Rolling big Screener Trade value,,91.0,77 to 101
 Trade value,1,1,Moses Malone,76ers,C,8.85,Elite int D Rolling big Screener Trade value,,58.0,44 to 68
+Trade value,1,1,Walt Frazier,Knicks,PG,8.72,Driver / fouls Elite peri D Glue Combo guard Trade value,,36.0,22 to 46
 Trade value,1,1,Yao Ming,Rockets,C,8.36,Elite int D Rolling big Screener Trade value,,142.0,124 to 169
 Trade value,1,1,Marcus Camby,2007-08 Nuggets,C,8.09,Elite int D Rolling big Trade value,,209.0,195 to 219
 Trade value,1,1,Bill Walton,Trail Blazers,C,7.75,Elite int D Rolling big Screener Trade value,,70.0,56 to 80
-Trade value,1,1,Walt Frazier,Knicks,PG,7.61,Driver / fouls Elite peri D Combo guard Trade value,faded:Glue,36.0,22 to 46
 Trade value,1,1,Nate Thurmond,,C,7.51,Elite int D Rolling big Screener Trade value,,82.0,68 to 92
 Trade value,1,1,Joel Embiid,76ers,C,7.39,Elite int D Stretch 4 Screener Trade value,faded:Fouls,56.0,42 to 66
 Trade value,1,1,Robert Parish,Celtics,C,7.11,Elite int D Rolling big Screener Trade value,,127.0,113 to 137
 Trade value,1,1,Jaren Jackson Jr.,,C,6.96,Elite int D 2-way wing Glue Stretch 4 Screener Trade value,S9 as alltime Grizzlies,145.0,131 to 155
+Trade value,1,1,Ron Artest,,SF,6.91,Pure shooter Elite peri D Glue Trade value,,98.0,84 to 108
 Trade value,1,1,Jack Sikma,,C,6.55,Elite int D Rolling big Screener Trade value,,237.0,223 to 247
 Trade value,1,1,Elvin Hayes,Wizards,PF,6.4,Elite int D Glue Rolling big Screener Trade value,,105.0,91 to 115
 Trade value,1,1,Pau Gasol,Grizzlies,C,6.25,Elite int D Rolling big Screener Trade value,,100.0,86 to 110
+Trade value,1,1,Eddie Jones,Hornets,SG,6.03,Pure shooter Elite peri D Glue Trade value,,75.0,61 to 85
 Trade value,1,1,Tyson Chandler,2011-12 Knicks,C,5.87,Elite int D Rolling big Screener Trade value,,223.0,209 to 233
 Trade value,1,1,Patrick Ewing,Knicks,C,5.83,Elite int D Rolling big Screener Trade value,,42.0,28 to 52
-Trade value,1,1,Ron Artest,,SF,5.41,Pure shooter Elite peri D Glue Trade value,,98.0,84 to 108
 Trade value,1,1,Gary Payton,Thunder,PG,5.17,Elite peri D Combo guard Trade value,faded:Scoring PG/Glue,53.0,39 to 63
 Trade value,1,1,Karl Malone,Jazz,PF,5.08,Elite int D Glue Rolling big Screener Trade value,,92.0,78 to 102
 Trade value,1,1,Dennis Johnson,Suns,PG,4.63,Elite peri D Combo guard Trade value,faded:Driver/Fouls/Glue,88.0,74 to 98
 Trade value,1,1,Doug Christie,2001-02 Kings,SG,4.5,Pure shooter Elite peri D Glue Trade value,S9 as alltime Raptors,190.0,172 to 217
 Trade value,1,1,Dolph Schayes,,PF,4.46,Elite int D Glue Stretch 4 Rolling big Screener Trade value,faded:Passer,51.0,37 to 61
+Trade value,1,1,Danny Green,2013-14 Spurs,SG,4.36,Elite peri D Glue Trade value,no S7-9 mins,288.0,274 to 298
 Trade value,1,1,Sidney Moncrief,Bucks,SG,4.23,Elite peri D Combo guard Trade value,faded:Driver/Fouls/Passer,103.0,89 to 113
-Trade value,1,1,Eddie Jones,Hornets,SG,3.94,Pure shooter Elite peri D Trade value,faded:Glue,75.0,61 to 85
 Trade value,1,1,Kevin McHale,Celtics,PF,3.91,Elite int D Rolling big Screener Trade value,,158.0,144 to 168
 Trade value,1,1,Dave Cowens,,C,3.59,Elite int D Rolling big Screener Trade value,,136.0,122 to 146
 Trade value,1,1,Elgin Baylor,Lakers,SF,3.57,Elite peri D Elite int D Trade value,faded:Driver/Glue,45.0,31 to 55
@@ -1815,7 +1872,6 @@ Trade value,1,1,Joakim Noah,Bulls,C,2.96,Elite int D Rolling big Screener Trade 
 Trade value,1,1,Marc Gasol,Grizzlies,C,2.51,Elite int D Rolling big Screener Trade value,,101.0,87 to 111
 Trade value,1,1,Bob Cousy,,PG,2.08,Elite peri D Scoring PG Combo guard Trade value,<6'2 faded:Fouls,79.0,65 to 89
 Trade value,1,1,Al Horford,Hawks,C,1.75,Elite int D Rolling big Trade value,,207.0,193 to 217
-Trade value,1,1,Danny Green,2013-14 Spurs,SG,1.36,Elite peri D Trade value,no S7-9 mins,288.0,274 to 298
 Trade value,1,1,Paul Arizin,,SF,1.05,Elite peri D Trade value,faded:Shooter/Fouls/Passer,64.0,50 to 74
 Trade value,1,1,Jerry Lucas,Kings,PF,-0.37,Elite int D Rolling big Screener Trade value,faded:Stretch 4/5,123.0,109 to 133
 Trade value,1,1,Roy Hibbert,Pacers,C,-0.89,Elite int D Screener Trade value,no S7-9 mins,271.0,257 to 281
@@ -1852,82 +1908,82 @@ Trade value,2,2,Bob McAdoo,,C,6.7,Driver / fouls Elite int D Screener Trade valu
 Trade value,2,2,Mel Daniels,,C,6.56,Elite int D Rolling big Screener Trade value,,124.0,106 to 151
 Trade value,2,2,Damian Lillard,Trail Blazers,PG,6.48,Pure shooter Scoring PG Combo guard Trade value,D<85 faded:Driver,85.0,67 to 112
 Trade value,2,2,Bob Pettit,,PF,6.43,Pure shooter Glue Stretch 4 Rolling big Screener Trade value,D<85,54.0,40 to 64
+Trade value,2,2,Michael Cooper,Lakers,SG,6.42,Elite peri D Glue Trade value,,162.0,148 to 172
+Trade value,2,2,Derrick White,,PG,6.29,Elite peri D Glue Scoring PG Combo guard Trade value,faded:Fouls,267.0,236 to 297
 Trade value,2,2,Chet Holmgren,,PF,6.11,Elite int D Stretch 4 Trade value,,115.0,101 to 125
 Trade value,2,2,Dirk Nowitzki,Mavericks,PF,6.09,Pure shooter Glue Stretch 4 Screener Trade value,faded:Driver/Fouls,28.0,14 to 38
+Trade value,2,2,Toumani Camara,,PF,6.05,Elite peri D Elite int D 2-way wing Glue Stretch 4 Trade value,,236.0,222 to 246
 Trade value,2,2,Jo Jo White,,PG,6.03,Elite peri D Combo guard Trade value,faded:Driver/Fouls/Scoring PG,165.0,151 to 175
+Trade value,2,2,Don Buse,,PG,6.01,Elite peri D Glue Combo guard Trade value,faded:Driver/Fouls/Passer,214.0,200 to 224
 Trade value,2,2,Ben Wallace,Pistons,C,6.0,Elite int D Rolling big Screener Trade value,S9 as classic 2003-04 Pistons,183.0,169 to 193
 Trade value,2,2,Clyde Drexler,Trail Blazers,SG,5.95,Glue Trade value,faded:Driver/Fouls/Passer,43.0,29 to 53
 Trade value,2,2,George Gervin,Spurs,SF,5.78,Trade value,faded:Driver/Fouls/Glue,99.0,85 to 109
 Trade value,2,2,Rony Seikaly,,C,5.77,Elite int D Rolling big Screener Trade value,,265.0,251 to 275
 Trade value,2,2,Kyrie Irving,Cavaliers,PG,5.74,Driver / fouls Combo guard Trade value,D<85 faded:Shooter/Scoring PG,48.0,34 to 58
+Trade value,2,2,Ron Harper,,PG,5.64,Elite peri D Glue Combo guard Trade value,faded:Passer,202.0,188 to 212
+Trade value,2,2,Ausar Thompson,,SF,5.56,Elite peri D Elite int D 2-way wing Glue Trade value,,212.0,198 to 222
 Trade value,2,2,Joe Dumars,Pistons,SG,5.56,Elite peri D Scoring PG Combo guard Trade value,faded:Shooter/Driver/Fouls,59.0,45 to 69
 Trade value,2,2,Allen Iverson,76ers,PG,5.52,Driver / fouls Elite peri D Combo guard Trade value,<6'2 faded:Scorer/Scoring PG,55.0,41 to 65
+Trade value,2,2,James Worthy,Lakers,SF,5.35,Elite int D 2-way wing Glue Screener Trade value,faded:Fouls,89.0,75 to 99
 Trade value,2,2,Nikola Jokic,Nuggets,C,5.14,Driver / fouls Rolling big Screener Trade value,D<85 S9 as current faded:Fouls,29.0,15 to 39
+Trade value,2,2,OG Anunoby,,SF,5.12,Elite peri D Elite int D 2-way wing Glue Trade value,,111.0,97 to 121
+Trade value,2,2,Bobby Jones,,SF,5.08,Elite peri D Elite int D 2-way wing Glue Trade value,,200.0,186 to 210
+Trade value,2,2,Bruce Bowen,Spurs,SF,5.04,Elite peri D Glue Trade value,,114.0,100 to 124
 Trade value,2,2,Penny Hardaway,Magic,PG,5.04,Combo guard Trade value,faded:Driver/Scoring PG/Glue,52.0,38 to 62
 Trade value,2,2,Scottie Barnes,,PF,4.96,Elite int D 2-way wing Glue Trade value,faded:Passer,147.0,129 to 174
+Trade value,2,2,Gerald Wallace,,SF,4.92,Elite peri D 2-way wing Glue Trade value,,130.0,116 to 140
+Trade value,2,2,Jaden McDaniels,,SF,4.89,Elite peri D Elite int D 2-way wing Glue Trade value,,151.0,137 to 161
+Trade value,2,2,Joe Caldwell,,SG,4.88,Elite peri D Glue Trade value,,262.0,231 to 292
 Trade value,2,2,Tim Hardaway,Warriors,PG,4.74,Elite peri D Scoring PG Combo guard Trade value,<6'2,157.0,139 to 184
-Trade value,2,2,Ron Harper,,PG,4.7,Elite peri D Combo guard Trade value,faded:Glue/Passer,202.0,188 to 212
-Trade value,2,2,Derrick White,,PG,4.61,Elite peri D Glue Scoring PG Combo guard Trade value,faded:Fouls,267.0,236 to 297
+Trade value,2,2,Tony Allen,,SG,4.73,Elite peri D Glue Trade value,faded:Combo G,251.0,237 to 261
 Trade value,2,2,Kyle Lowry,Raptors,PG,4.61,Pure shooter Scoring PG Combo guard Trade value,<6'2,234.0,216 to 261
+Trade value,2,2,Amen Thompson,,SG,4.58,Elite peri D 2-way wing Glue Trade value,,178.0,164 to 188
 Trade value,2,2,Gail Goodrich,,SG,4.45,Pure shooter Combo guard Trade value,<6'2,149.0,135 to 159
-Trade value,2,2,James Worthy,Lakers,SF,4.41,Elite int D 2-way wing Screener Trade value,faded:Fouls/Glue,89.0,75 to 99
 Trade value,2,2,Dave DeBusschere,1971-72 Knicks,PF,4.35,Elite int D 2-way wing Stretch 4 Rolling big Trade value,S9 as alltime Knicks,143.0,129 to 153
 Trade value,2,2,Jalen Brunson,,PG,4.33,Scoring PG Combo guard Trade value,D<85 faded:Driver,107.0,93 to 117
 Trade value,2,2,Pete Maravich,Jazz,SG,4.32,Driver / fouls Combo guard Trade value,D<85 faded:Shooter,62.0,48 to 72
-Trade value,2,2,Ausar Thompson,,SF,4.06,Elite peri D Elite int D 2-way wing Trade value,,212.0,198 to 222
+Trade value,2,2,Norm Van Lier,,PG,4.27,Elite peri D Glue Trade value,no S7-9 mins,304.0,OVR est
+Trade value,2,2,Jerry Sloan,,SG,4.09,Elite peri D Glue Trade value,faded:Fouls,144.0,130 to 154
+Trade value,2,2,Jrue Holiday,Pelicans,SG,4.04,Elite peri D Glue Trade value,no S7-9 mins,196.0,182 to 206
+Trade value,2,2,Dick Van Arsdale,,SG,3.96,Glue Trade value,faded:Passer,134.0,120 to 144
 Trade value,2,2,Dominique Wilkins,Hawks,SF,3.91,Glue Trade value,D<85 faded:Driver,69.0,55 to 79
-Trade value,2,2,Bobby Jones,,SF,3.58,Elite peri D Elite int D 2-way wing Trade value,,200.0,186 to 210
+Trade value,2,2,Alex Caruso,,SF,3.72,Elite peri D Glue Trade value,,270.0,239 to 300
 Trade value,2,2,Mitch Richmond,Kings,SG,3.55,Pure shooter Trade value,D<85 faded:Takeover/Scorer/Fouls,38.0,24 to 48
 Trade value,2,2,David Thompson,,SG,3.54,Glue Trade value,,106.0,92 to 116
+Trade value,2,2,Dan Roundfield,,PF,3.53,Elite int D 2-way wing Glue Screener Trade value,no S7-9 mins,299.0,OVR est
 Trade value,2,2,Tony Parker,Spurs,PG,3.53,Driver / fouls Combo guard Trade value,D<85 faded:Scoring PG,97.0,83 to 107
 Trade value,2,2,John Starks,,SG,3.51,Elite peri D Combo guard Trade value,,171.0,153 to 198
-Trade value,2,2,Don Buse,,PG,3.42,Elite peri D Combo guard Trade value,faded:Driver/Fouls/Glue,214.0,200 to 224
-Trade value,2,2,Michael Cooper,Lakers,SG,3.42,Elite peri D Trade value,,162.0,148 to 172
 Trade value,2,2,Wes Unseld,,C,3.42,Rolling big Screener Trade value,,153.0,139 to 163
-Trade value,2,2,Toumani Camara,,PF,3.3,Elite peri D Elite int D 2-way wing Stretch 4 Trade value,,236.0,222 to 246
-Trade value,2,2,Tony Allen,,SG,3.28,Elite peri D Trade value,faded:Combo G,251.0,237 to 261
+Trade value,2,2,Paul Pressey,1984-85 Bucks,SG,3.35,Elite peri D Glue Trade value,,329.0,298 to 359
+Trade value,2,2,Dyson Daniels,,SF,3.23,Elite peri D Glue Trade value,no S7-9 mins,282.0,268 to 292
+Trade value,2,2,Brandon Rush,,SG,3.14,Glue Trade value,no S7-9 mins,1244.0,OVR est
 Trade value,2,2,Dennis Rodman,Bulls,PF,3.09,Elite int D Rolling big Screener Trade value,,173.0,159 to 183
-Trade value,2,2,Amen Thompson,,SG,3.08,Elite peri D 2-way wing Trade value,,178.0,164 to 188
 Trade value,2,2,Mikal Bridges,,SG,3.05,Elite peri D Glue Trade value,,250.0,232 to 277
+Trade value,2,2,Luol Deng,,SF,2.99,Glue Trade value,,225.0,211 to 235
 Trade value,2,2,Rick Barry,,SF,2.95,Driver / fouls 2-way wing Glue Trade value,D<85 faded:Passer,66.0,52 to 76
-Trade value,2,2,Norm Van Lier,,PG,2.77,Elite peri D Trade value,no S7-9 mins,304.0,OVR est
 Trade value,2,2,Nate Archibald,,PG,2.73,Driver / fouls Combo guard Trade value,D<85 <6'2,161.0,143 to 188
 Trade value,2,2,Maurice Lucas,,PF,2.69,Elite int D Rolling big Screener Trade value,,211.0,197 to 221
 Trade value,2,2,Fat Lever,,PG,2.67,Elite peri D Combo guard Trade value,,140.0,126 to 150
-Trade value,2,2,Jerry Sloan,,SG,2.64,Elite peri D Trade value,faded:Fouls,144.0,130 to 154
 Trade value,2,2,Bam Adebayo,,C,2.61,Elite int D 2-way wing Rolling big Trade value,,148.0,134 to 158
+Trade value,2,2,Nate McMillan,,PG,2.4,Elite peri D Glue Trade value,no S7-9 mins,576.0,OVR est
 Trade value,2,2,Cason Wallace,,SG,2.14,Elite peri D Trade value,,259.0,245 to 269
-Trade value,2,2,OG Anunoby,,SF,2.12,Elite peri D Elite int D 2-way wing Trade value,,111.0,97 to 121
-Trade value,2,2,Bruce Bowen,Spurs,SF,2.04,Elite peri D Trade value,,114.0,100 to 124
-Trade value,2,2,Dan Roundfield,,PF,2.03,Elite int D 2-way wing Screener Trade value,no S7-9 mins,299.0,OVR est
+Trade value,2,2,Shane Battier,Grizzlies,SF,2.14,Elite peri D Glue Trade value,,172.0,158 to 182
 Trade value,2,2,Steve Nash,2004-05 Suns,PG,1.99,Scoring PG Combo guard Trade value,D<85 S9 as alltime Suns,74.0,60 to 84
-Trade value,2,2,Gerald Wallace,,SF,1.92,Elite peri D 2-way wing Trade value,,130.0,116 to 140
-Trade value,2,2,Jaden McDaniels,,SF,1.89,Elite peri D Elite int D 2-way wing Trade value,,151.0,137 to 161
-Trade value,2,2,Joe Caldwell,,SG,1.88,Elite peri D Trade value,,262.0,231 to 292
-Trade value,2,2,Paul Pressey,1984-85 Bucks,SG,1.85,Elite peri D Trade value,,329.0,298 to 359
 Trade value,2,2,Dan Issel,,PF,1.81,Elite int D Glue Rolling big Screener Trade value,,228.0,210 to 255
-Trade value,2,2,Dyson Daniels,,SF,1.73,Elite peri D Trade value,no S7-9 mins,282.0,268 to 292
 Trade value,2,2,Stephon Castle,,SG,1.56,Elite peri D 2-way wing Trade value,,213.0,195 to 240
 Trade value,2,2,Rajon Rondo,Celtics,PG,1.21,Elite peri D Combo guard Trade value,<6'2 faded:Passer,168.0,154 to 178
 Trade value,2,2,David West,,PF,1.17,2-way wing Screener Trade value,no S7-9 mins,356.0,325 to 386
-Trade value,2,2,Jrue Holiday,Pelicans,SG,1.04,Elite peri D Trade value,no S7-9 mins,196.0,182 to 206
-Trade value,2,2,Dick Van Arsdale,,SG,1.01,Trade value,faded:Passer,134.0,120 to 144
 Trade value,2,2,Paul Pierce,Celtics,SF,0.93,Elite peri D Trade value,,60.0,46 to 70
-Trade value,2,2,Nate McMillan,,PG,0.9,Elite peri D Trade value,no S7-9 mins,576.0,OVR est
 Trade value,2,2,Anthony Mason,Hornets,C,0.76,Elite int D 2-way wing Screener Trade value,no S7-9 mins,298.0,OVR est
-Trade value,2,2,Alex Caruso,,SF,0.72,Elite peri D Trade value,,270.0,239 to 300
-Trade value,2,2,Shane Battier,Grizzlies,SF,0.64,Elite peri D Trade value,,172.0,158 to 182
+Trade value,2,2,Jamaal Wilkes,,SF,0.76,2-way wing Glue Trade value,no S7-9 mins,307.0,276 to 337
 Trade value,2,2,Larry Costello,,PG,0.54,Elite peri D Trade value,<6'2 no S7-9 mins,303.0,OVR est
 Trade value,2,2,Maurice Cheeks,,PG,0.48,Elite peri D Trade value,<6'2 no S7-9 mins,266.0,235 to 296
 Trade value,2,2,Isiah Thomas,Pistons,PG,0.41,Combo guard Trade value,<6'2 faded:Driver/Fouls,169.0,155 to 179
 Trade value,2,2,Marcus Smart,,SG,0.28,Trade value,no S7-9 mins,484.0,453 to 514
-Trade value,2,2,Brandon Rush,,SG,0.14,Trade value,no S7-9 mins,1244.0,OVR est
-Trade value,2,2,Luol Deng,,SF,-0.01,Trade value,,225.0,211 to 235
 Trade value,2,2,Mookie Blaylock,,PG,-0.02,Elite peri D Trade value,<6'2 no S7-9 mins,300.0,OVR est
 Trade value,2,2,Ivica Zubac,,C,-0.1,Elite int D Screener Trade value,no S7-9 mins,273.0,242 to 303
 Trade value,2,2,Neemias Queta,,C,-0.56,Elite int D Trade value,no S7-9 mins,502.0,471 to 532
 Trade value,2,2,Mario Chalmers,,PG,-0.65,Trade value,no S7-9 mins,762.0,OVR est
-Trade value,2,2,Jamaal Wilkes,,SF,-0.74,2-way wing Trade value,no S7-9 mins,307.0,276 to 337
 Trade value,2,2,Donovan Clingan,,C,-0.84,Elite int D Trade value,no S7-9 mins,322.0,291 to 352
 Trade value,2,2,Paul Millsap,,PF,-0.88,Elite int D Screener Trade value,no S7-9 mins,242.0,OVR est
 Trade value,2,2,Lenny Wilkens,,PG,-1.52,Trade value,<6'2 no S7-9 mins,364.0,OVR est
